@@ -35,7 +35,7 @@ char *version="$VER: DOpus_Icon 1.8 (" __DATE__ ") made under GPL license by Jac
 struct DOpusBase *DOpusBase;
 struct IntuitionBase *IntuitionBase;
 struct GfxBase *GfxBase = NULL;
-struct Library *LayersBase = NULL;
+struct LayersBase *LayersBase = NULL;
 struct Library *IconBase = NULL;
 
 char protect_flags[6]={          /* The protection bits we understand */
