@@ -58,6 +58,8 @@ struct dopus_func_start
 	struct Segment *resseg;	/* Resident Segment pointer      */
 };
 
-#define SEG_DISK  0
+#define SEG_PRINT 0
+
+/*#define SEG_DISK  0
 #define SEG_PRINT 1
-#define SEG_ICON  2
+#define SEG_ICON  2*/
