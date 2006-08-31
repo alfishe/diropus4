@@ -27,7 +27,7 @@ The release of Directory Opus 4 under the GPL in NO WAY affects
 the existing commercial status of Directory Opus 5.
 
 */
-
+/*
 #include "dopus.h"
 
 static struct ViewPort *cy_VPort;
@@ -147,4 +147,4 @@ void togglecycle()
 int checkcycling()
 {
 	return (cy_Command == CY_CYCL);
-}
+}*/

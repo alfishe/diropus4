@@ -51,6 +51,7 @@ void do_path_completion(int win, USHORT qual)
 	else
 	{
 		IIntuition->DisplayBeep(NULL);
+		IDOS->FreeDosObject(DOS_FIB, finfo);
 		return;
 	}
 
@@ -158,6 +159,7 @@ void do_path_completion(int win, USHORT qual)
 		{
 			IIntuition->DisplayBeep(NULL);
 			IDOpus->ActivateStrGad(&path_strgadget[win], Window);
+			IDOS->FreeDosObject(DOS_FIB, finfo);
 			return;
 		}
 	}

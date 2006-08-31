@@ -403,11 +403,15 @@ int check_dest_path(struct function_data *);
 void build_default_string(char *, char *, char *, char *, char *);
 
 /* cycling.c */
+/*
+ * REMOVED
+ *
 void colourcycle(void);
 int initcycle(struct ViewPort *, UWORD *, int, struct C_Range *, int);
 void stopcycle(void);
 void togglecycle(void);
 int checkcycling(void);
+*/
 
 /* doerror.c */
 int doerror(int);
