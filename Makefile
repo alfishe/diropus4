@@ -87,8 +87,9 @@ clean-prog:
 # commands if one is entered as a goal for "make"
 # on the command line (like: make rev all).
 
-.PHONY : ver rev sub
+.PHONY : ver rev sub touch
 ver: sub
 rev: sub
+touch: sub
 sub: 
 	-@echo -n

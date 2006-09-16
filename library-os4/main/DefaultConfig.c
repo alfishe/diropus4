@@ -142,8 +142,11 @@ int _DOpus_DefaultConfig(struct DOpusIFace *Self, struct ConfigStuff *cstuff)
 	config->hidepatparsed[0] = 0;
 
 
-	config->autodirs[0][0] = 0;
-	config->autodirs[1][0] = 0;
+	Self->LStrCpy(config->autodirs[0], "SYS:");
+	Self->LStrCpy(config->autodirs[1], "RAM:");
+//	config->autodirs[0][0] = 0;
+//	config->autodirs[1][0] = 0;
+
 	config->startupscript[0] = 0;
 	config->uniconscript[0] = 0;
 	config->configreturnscript[0] = 0;
@@ -157,7 +160,7 @@ int _DOpus_DefaultConfig(struct DOpusIFace *Self, struct ConfigStuff *cstuff)
 	for(a = 0; a < 3; a++)
 	{
 		config->arrowpos[a] = 2;
-		config->arrowsize[a] = 8;
+		config->arrowsize[a] = 16; //8;
 	}
 	config->sliderwidth = 16; //10;
 	config->sliderheight = 16; //7;
@@ -194,12 +197,6 @@ int _DOpus_DefaultConfig(struct DOpusIFace *Self, struct ConfigStuff *cstuff)
 	config->stringselfgcol = 1;
 	config->stringselbgcol = 4;
 
-/*	for(i = 0; i < NUMFONTS; i++)
-	{
-		config->fontsizes[i] = 8;
-		Self->LStrCpy(config->fontbufs[i], "topaz.font");
-	}*/
-
 	for(i = 0; i < NUMFONTS; i++)
 	{
 		config->fontsizes[i] = 16;
@@ -208,11 +205,10 @@ int _DOpus_DefaultConfig(struct DOpusIFace *Self, struct ConfigStuff *cstuff)
 	config->fontsizes[0] = 8;
 	Self->LStrCpy(config->fontbufs[0], "topaz.font");
 
-	config->generalscreenflags = SCR_GENERAL_TINYGADS | SCR_GENERAL_INDICATERMB | SCR_GENERAL_REQDRAG | SCR_GENERAL_WINBORDERS;
+	config->generalscreenflags = SCR_GENERAL_TITLESTATUS | SCR_GENERAL_TINYGADS | SCR_GENERAL_INDICATERMB | SCR_GENERAL_REQDRAG | SCR_GENERAL_WINBORDERS | SCR_GENERAL_NEWLOOKPROP;
 
 	IExec->CopyMem((char *)defaultpalette, (char *)config->new_palette, sizeof(defaultpalette));
 
-//	config->screenmode = MODE_WORKBENCHCLONE;
 	config->screenmode = MODE_WORKBENCHUSE;
 	config->scrdepth = 3;
 	config->scrw = -1;
@@ -249,11 +245,17 @@ int _DOpus_DefaultConfig(struct DOpusIFace *Self, struct ConfigStuff *cstuff)
 
 	/* Buttons */
 	for(i = 0; i < 42; i++)
+	{
 		Self->AssignGadget(cstuff, 0, i, defgads[i], deffuncs[i]);
+	}
 	for(i = 0; i < 42; i++)
+	{
 		Self->AssignGadget(cstuff, 0, i + 42, revgads[i], revfuncs[i]);
+	}
 	for(i = 78; i < GADCOUNT; i++)
+	{
 		Self->AssignGadget(cstuff, 0, i, NULL, NULL);
+	}
 
 	if((firstbank = cstuff->firstbank))
 	{
@@ -305,22 +307,22 @@ int _DOpus_DefaultConfig(struct DOpusIFace *Self, struct ConfigStuff *cstuff)
 		config->menutit[i][0] = 0;
 	}
 
-	for(i = 0; i < 9; i++)
+	for(i = 0; i < 8; i++)
 	{
 		Self->AssignMenu(cstuff, i, defmenus1[i], deffuncs1[i]);
 		config->menu[i].key = defmenkeys1[i];
 		config->menu[i].qual = defmenqual1[i];
 	}
-	for(i = 20; i < 29; i++)
+	for(i = 20; i < 25; i++)
 	{
 		h = i - 20;
 		Self->AssignMenu(cstuff, i, defmenus2[h], deffuncs2[h]);
 		config->menu[i].key = defmenkeys2[h];
 		config->menu[i].qual = defmenqual2[h];
 	}
-	for(i = 26; i < 29; i++)
+	for(i = 23; i < 29; i++)
 	{
-		config->menu[i].which = FLAG_OUTWIND | FLAG_CDSOURCE | FLAG_DOALL | FLAG_SCANDEST | ((i == 27) ? 0 : FLAG_RECURSE);
+		config->menu[i].which = FLAG_OUTWIND | FLAG_CDSOURCE | FLAG_DOALL | FLAG_SCANDEST | 0;
 		config->menu[i].delay = -1;
 	}
 
@@ -343,7 +345,9 @@ int _DOpus_DefaultConfig(struct DOpusIFace *Self, struct ConfigStuff *cstuff)
 			Self->LStrCpy(type->type, deftype_type[i]);
 			Self->LStrCpy(type->typeid, deftype_typeid[i]);
 			if((type->recognition = Self->LAllocRemember(&cstuff->typekey, strlen(deftype_recog[i]) + 1, 0)))
+			{
 				Self->LStrCpy(type->recognition, deftype_recog[i]);
+			}
 			for(a = 0; a < 4; a++)
 			{
 				if(deftype_funcs[i][a])
@@ -352,7 +356,7 @@ int _DOpus_DefaultConfig(struct DOpusIFace *Self, struct ConfigStuff *cstuff)
 					Self->LStrCpy(type->actionstring[b], deftype_action[i][a]);
 					type->which[b] = deftype_which[i][a];
 					type->delay[b] = deftype_delay[i][a];
-					type->stack[b] = 4000;
+					type->stack[b] = 16384; //4000;
 					if((type->function[b] = Self->LAllocRemember(&cstuff->typekey, strlen(deftype_funcs[i][a]) + 1, 0)))
 					{
 						Self->LStrCpy(type->function[b], deftype_funcs[i][a]);

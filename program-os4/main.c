@@ -1255,17 +1255,23 @@ struct TextFont *getfont(STRPTR font, int *size, int noprop)
 	sfont.ta_Name = (STRPTR)font;
 	sfont.ta_YSize = *size;
 	if((tf = IGraphics->OpenFont(&sfont)) && tf->tf_YSize == sfont.ta_YSize && (!(tf->tf_Flags & FPF_PROPORTIONAL) || !noprop))
+	{
 		return (tf);
+	}
 
 	if(!DiskfontBase || !(tf = IDiskfont->OpenDiskFont(&sfont)))
 	{
 		if((tf = IGraphics->OpenFont(&sfont)))
+		{
 			*size = tf->tf_YSize;
+		}
 	}
 	if(!tf || (tf->tf_Flags & FPF_PROPORTIONAL && noprop))
 	{
 		if(tf)
+		{
 			IGraphics->CloseFont(tf);
+		}
 		strcpy(font, "topaz.font");
 		*size = 8;
 		sfont.ta_YSize = 8;

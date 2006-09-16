@@ -65,7 +65,7 @@ const static char *defgads[42] =
 	"",
 	"",
 	"",
-	"Arc Ext",
+	"Extract",
 	"Edit",
 	
 	"",
@@ -220,9 +220,8 @@ const static char *defgads[42] =
 	"",
 	"",
 	"",
-}, *defmenus1[9] =
+}, *defmenus1[8] =
 {
-	"Current dir~",
 	"Help!",
 	"Error help~",
 	"Configure~",
@@ -231,9 +230,8 @@ const static char *defgads[42] =
 	"Iconify",
 	"Button Iconify",
 	"Quit"
-}, *deffuncs1[9] =
+}, *deffuncs1[8] =
 {
-	"*CD",
 	"*Help",
 	"*ErrorHelp",
 	"*Configure",
@@ -244,66 +242,66 @@ const static char *defgads[42] =
 	"*Quit"
 }, *defmenus2[9] =
 {
-	"Disk copy",
-	"Format",
-	"Install~",
 	"Relabel",
 	"Print dir",
 	"Disk info~",
-	"LHA add",
-	"Arc add",
-	"Zoo add"
+	"Create LhA archive",
+	"Create ZIP archive",
+	NULL,
+	NULL,
+	NULL,
+	NULL
 }, *deffuncs2[9] =
 {
-	"*Diskcopy",
-	"*Format",
-	"*Install",
 	"*Relabel",
 	"*PrintDir",
 	"*DiskInfo",
-	"LHA -x a \"{d}{RsEnter LHA archive name}\" {O}",
-	"Arc a \"{d}{RsEnter Arc archive name}\" {O}",
-	"Zoo a \"{d}{RsEnter Zoo archive name}\" {O}"
+	"LHA -er a \"{d}{RsArchive name:.lha}\" {O}",
+	"ZIP -rN \"{d}{RsArchive name:.zip}\" {O}",
+	NULL,
+	NULL,
+	NULL,
+	NULL
 }, *deftype_type[5] =
 {
-	"LHA archive",
-	"ARC archive",
-	"ZOO archive",
+	"Archive",
+	"PDF document",
+	"PS document",
 	"Icon",
 	"Default"
 }, *deftype_typeid[5] =
 {
-	"LHA",
 	"ARC",
-	"ZOO",
+	"PDF",
+	"PS",
 	"ICON",
 	"DEFAULT"
 }, *deftype_recog[6] =
 {
-	"\002*.(lzh|lha)",
-	"\002*.arc",
-	"\002*.zoo",
-	"\001$E310\376\002*.info",
+	"\002#?.(lzh|lha|lzx|zip|tar|tgz|tar.gz|tar.bz2)",
+	"\001%PDF-1.?\376\002#?.pdf",
+	"\001%!PS\376\002#?.(ps|eps|pdf)",
+	"\001$E310\376\002#?.info",
 	"\002*"
 }, *deftype_funcs[5][4] =
 {
 	{
-		"LHA v {f}",
-		"LHA -x -M x {f}",
-		"LHA v {f}",
-		"LHA -x -M x {f}"
+		"xadUnFile FROM {f} DESTDIR {d} SFS NOABS",
+		"xadUnFile {f} INFO VERBOSE",
+		"xadUnFile {f} INFO VERBOSE",
+		"xadUnFile FROM {f} DESTDIR {d} SFS NOABS"
 	},
 	{
-		"Arc v {f}",
-		"Arc x {f}",
-		"Arc v {f}",
-		"Arc x {f}"
+		"SYS:Utilities/AmiPDF/AmiPDF {f} PUBSCREEN {Qs}",
+		NULL,
+		NULL,
+		NULL
 	},
 	{
-		"Zoo v {f}",
-		"Zoo x// {f}",
-		"Zoo v {f}",
-		"Zoo x// {f}"
+		"SYS:Utilities/AmiGS/AmiGS {f} PUBSCREEN {Qs}",
+		NULL,
+		NULL,
+		NULL
 	},
 	{
 		"*IconInfo",
@@ -320,22 +318,16 @@ const static char *defgads[42] =
 }, deftype_funcpos[5][4] =
 {
 	{
-		FTFUNC_DOUBLECLICK,
 		FTFUNC_CLICKMCLICK,
 		FTFUNC_READ,
+		FTFUNC_SHOW,
 		FTFUNC_AUTOFUNC1
 	},
 	{
 		FTFUNC_DOUBLECLICK,
-		FTFUNC_CLICKMCLICK,
-		FTFUNC_READ,
-		FTFUNC_AUTOFUNC1
 	},
 	{
 		FTFUNC_DOUBLECLICK,
-		FTFUNC_CLICKMCLICK,
-		FTFUNC_READ,
-		FTFUNC_AUTOFUNC1
 	},
 	{
 		FTFUNC_DOUBLECLICK
@@ -347,22 +339,16 @@ const static char *defgads[42] =
 }, *deftype_action[5][4] =
 {
 	{
-		"Listing LHA archive...",
-		"Extracting files from LHA archive...",
-		"Listing LHA archive...",
-		"Extracting files from LHA archive..."
+		"Extracting files from archive...",
+		"Listing archive...",
+		"Listing archive...",
+		"Extracting files from archive..."
 	},
 	{
-		"Listing Arc archive...",
-		"Extracting files from Arc archive...",
-		"Listing Arc archive...",
-		"Extracting files from Arc archive..."
+		"Displaying PDF document..."
 	},
 	{
-		"Listing Zoo archive...",
-		"Extracting files from Zoo archive...",
-		"Listing Zoo archive...",
-		"Extracting files from Zoo archive..."
+		"Displaying PS document..."
 	},
 	{
 		"Examining icon..."
@@ -380,16 +366,10 @@ const static char *defgads[42] =
 		2
 	},
 	{
-		0,
-		2,
-		0,
-		2
+		0
 	},
 	{
-		-1,
-		2,
-		-1,
-		2
+		0
 	},
 	{
 		2,
@@ -507,22 +487,22 @@ const static struct DefaultGadFlag default_gadflags[] =
 const static short deftype_which[5][4] =
 {
 	{
-		FLAG_DOALL | FLAG_OUTFILE,
 	 	FLAG_SCANDEST | FLAG_DOALL | FLAG_CDDEST | FLAG_OUTWIND,
 		FLAG_DOALL | FLAG_OUTFILE,
-		FLAG_SCANDEST | FLAG_DOALL | FLAG_CDDEST | FLAG_OUTWIND
-	},
-	{
-		FLAG_DOALL | FLAG_OUTFILE,
-		FLAG_SCANDEST | FLAG_DOALL | FLAG_CDDEST | FLAG_OUTWIND,
 		FLAG_DOALL | FLAG_OUTFILE,
 		FLAG_SCANDEST | FLAG_DOALL | FLAG_CDDEST | FLAG_OUTWIND
 	},
 	{
-		FLAG_DOALL | FLAG_OUTWIND,
-		FLAG_SCANDEST | FLAG_DOALL | FLAG_CDDEST | FLAG_OUTWIND,
-		FLAG_DOALL | FLAG_OUTWIND,
-		FLAG_SCANDEST | FLAG_DOALL | FLAG_CDDEST | FLAG_OUTWIND
+		0,
+		0,
+		0,
+		0
+	},
+	{
+		0,
+		0,
+		0,
+		0
 	},
 	{
 		0,

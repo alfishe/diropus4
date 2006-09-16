@@ -31,6 +31,7 @@ endif
 
 all: $(BUMPREV) DirectoryOpus
 
+# DirectoryOpus itself
 DirectoryOpus: $(OBJS)
 	$(CC) -o $@.debug $^ $(LDFLAGS)
 	$(STRIP) -s $@.debug -o $@
@@ -43,10 +44,12 @@ strings.c: ../catalogs/DOpus4.cd dopusstrings.h strings_c.sd
 dopusstrings.h: ../catalogs/DOpus4.cd dopusstrings_h.sd
 	$(FLEXCAT) ../catalogs/DOpus4.cd dopusstrings.h=dopusstrings_h.sd
 
+# revision targets
 .PHONY: revision
 revision:
 	revbump DirectoryOpus $(REVISE)
 
+# clean targets
 clean:
 	@rm -f *.o $(APPNAME) $(APPNAME).debug
 	@rm -f dopusstrings.h strings.c
