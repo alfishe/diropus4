@@ -1,10 +1,10 @@
-## version $VER: DOpus4_Print.catalog 4.0 (21.11.2012)
+## version $VER: DOpus4_Print.catalog 4.0 (14.02.2015) (c) Mariusz Danilewicz <mandi@interia.pl>
 ## language polish
-## codeset 0
+## codeset 5
 ;
 ;#basename Dopus4_Print
 ;#language english
-;#version 3
+;#version 4
 ;
 ; DOpus4_Print.cd - Directory Opus 4 Print module catalog description file
 ;
@@ -56,31 +56,31 @@ Tabulator
 ; Tab size
 ;
 STR_PRINT_PITCH
-Gëstoôê
+Gêsto¶æ
 ; Print pitch
 ;
 STR_QUALITY
-Jakoôê
+Jako¶æ
 ; Density
 ;
 STR_EJECT
-Wysuï stronë
+Wysuñ stronê
 ; Eject final page
 ;
 STR_IGNORE
-Ignoruj margines dolny
+Ignoruj dolny margines
 ; Ignore bottom margin
 ;
 STR_ADD_CR
-Doda? powrotu karetki do wysuwu strony
+Dodaj powrót karetki do kodu wysuniêcia strony
 ; Add carriage return to formfeeds
 ;
 STR_EJECT_FIRST
-Wysuni?cie strony przed drukowaniem
+Wysuñ stronê prze wydrukiem
 ; Eject page before printing
 ;
 STR_INIT_PRINTER
-Zainicjowa? drukarki
+Inicjalizacja drukarki
 ; Initialize Printer
 ;
 STR_CONFIGURATION
@@ -88,7 +88,7 @@ STR_CONFIGURATION
 ; configuration...
 ;
 STR_TITLE
-Tytuî
+Tytu³
 ; Title
 ;
 STR_DATE
@@ -112,7 +112,7 @@ Drukuj
 ; Print
 ;
 STR_EXIT
-Wyjôcie
+Wyj¶cie
 ; Exit
 ;
 STR_OUTPUT_TO
@@ -144,11 +144,11 @@ Kursywa
 ; Italics
 ;
 STR_UNDERLINED
-Podkreôlony
+Podkre¶lony
 ; UnLined
 ;
 STR_DOUBLESTRIKE
-Przekreôlony
+Przekre¶lony
 ; DbStrik
 ;
 STR_SHADOW
@@ -156,7 +156,7 @@ Z cieniem
 ; Shadow
 ;
 STR_DRAFT
-Zwykîa
+Zwyk³a
 ; Draft
 ;
 STR_LETTER
@@ -164,7 +164,7 @@ Listowa
 ; Letter
 ;
 STR_HEADER
-Nagîówek
+Nag³ówek
 ; Header
 ;
 STR_FOOTER
@@ -196,51 +196,51 @@ Drukowanie katalogu
 ; Printdir
 ;
 STR_UNABLE_TO_OPEN_FILE
-Nie moûna otworzyê pliku. Spróbowaê ponownie?
+Nie mo¿na otworzyæ pliku. Spróbowaæ ponownie?
 ; Unable to open file. Try again?
 ;
 STR_UNABLE_TO_OPEN_OUTPUT
-Nie moûna otworzyê pliku wyjôciowego. Spróbowaê ponownie?
+Nie mo¿na otworzyæ pliku wyj¶ciowego. Spróbowaæ ponownie?
 ; Unable to open output file. Try again?
 ;
 STR_UNABLE_TO_OPEN_PRINTER
-Nie moûna otworzyê drukarki. Spróbowaê ponownie?
+Nie mo¿na otworzyæ drukarki. Spróbowaæ ponownie?
 ; Unable to open printer. Try again?
 ;
 STR_ERROR_PRINTING_DIR
-Bîâd drukowania katalogu. Spróbowaê ponownie?
+B³±d drukowania katalogu. Spróbowaæ ponownie?
 ; Error printing directory. Try again?
 ;
 STR_INCORRECT_PASSWORD
-Podano zîe hasîo. Spróbowaê ponownie?
+Podano z³e has³o. Spróbowaæ ponownie?
 ; Incorrect password entered. Try again?
 ;
 STR_PRINT_ERROR
-Bîâd drukowania! Spróbowaê ponownie?
+B³±d drukowania! Spróbowaæ ponownie?
 ; Print error! Try again?
 ;
 STR_REALLY_ABORT
-Przerwaê operacjë drukowania?
+Przerwaæ operacjê drukowania?
 ; Really abort print operation?
 ;
 STR_CREATING_FILE
-Tworzë plik
+Tworzê plik
 ; Creating file
 ;
 STR_OPENING_PRINTER
-Otwieram drukarkë
+Otwieram drukarkê
 ; Opening printer
 ;
 STR_LOADING_FILE
-Wczytujë plik...
+Wczytujê plik...
 ; Loading file...
 ;
 STR_PRINTING_FILE
-Drukujë plik...
+Drukujê plik...
 ; Printing file...
 ;
 STR_PRESS_ESCAPE
-Aby przerwaê naciônij ESC
+Aby przerwaæ naci¶nij ESC
 ; Press ESC to abort
 ;
 STR_PAGE

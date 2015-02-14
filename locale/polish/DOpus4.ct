@@ -1,10 +1,10 @@
-## version $VER: DOpus4.catalog 4.0 (21.11.2012)
+## version $VER: DOpus4.catalog 4.0 (14.02.2015) (c) Mariusz Danilewicz <mandi@interia.pl>
 ## language polish
-## codeset 0
+## codeset 5
 ;
 ;#basename DOpus4
 ;#language english
-;#version 3
+;#version 4
 ;
 ; DOpus4.cd - Directory Opus 4 catalog description file
 ;
@@ -18,11 +18,11 @@ Katalogów: %03ld/%03ld   Plików: %03ld/%03ld   Bajtów: %7s/%7s
 ; Dirs : %03ld/%03ld  Files : %03ld/%03ld  Bytes : %7s/%7s
 ;
 STR_DOPUS_ALREADY_RUNNING
-Directory Opus jest juû uruchomiony.\nCzy uruchomiê kolejnâ kopië?
+Directory Opus jest ju¿ uruchomiony.\nCzy uruchomiæ kolejn± kopiê?
 ; Directory Opus is already resident in memory.\nDo you want to run another copy?
 ;
 STR_UNABLE_TO_OPEN_WINDOW
-Nie moûna otworzyê ekranu/okna!
+Nie mo¿na otworzyæ ekranu/okna!
 ; Unable to open screen/window!
 ;
 STR_WELCOME_TO_DOPUS
@@ -34,7 +34,7 @@ Witaj ponownie w programie Directory Opus!
 ; Welcome back to Directory Opus!
 ;
 STR_INTERROGATING_FILE
-Rozpoznajë typ pliku...
+Rozpoznajê typ pliku...
 ; Interrogating file...
 ;
 STR_READING_DIRECTORY
@@ -46,11 +46,11 @@ Podaj argumenty dla \"%s\"
 ; Enter arguments for \"%s\"
 ;
 STR_ENTER_DIRECTORY_NAME
-Podaj nazwë katalogu
+Podaj nazwê katalogu
 ; Enter directory name
 ;
 STR_DIRECTORY_CREATED
-Katalog zostaî utworzony.
+Katalog zosta³ utworzony.
 ; Directory created.
 ;
 STR_DIRECTORY
@@ -58,27 +58,27 @@ Katalog
 ; Directory 
 ;
 STR_DEVICE_LIST
-Lista urzâdzeï\n\n
+Lista urz±dzeñ\n\n
 ; Device list\n\n
 ;
 STR_NO_CHIP_FOR_ICON
-Zbyt maîo wolnej pamiëci chip do wyôwietlenia ikonki
+Nie mo¿na wczytaæ ikonki
 ; Cannot load icon
 ;
 STR_ERROR_IN_IFF
-Bîâd w strukturze pliku IFF
+B³±d w strukturze pliku IFF
 ; Error in IFF structure
 ;
 STR_CANT_ALLOCATE_AUDIO
-Nie moûna zaalokowac kanîów audio
+Nie mo¿na zaalokowac kan³ów audio
 ; Can't allocate audio channels
 ;
 STR_FILE_EXISTS_REPLACE
-\"%s\" juû istnieje! Zastâpiê?
+\"%s\" ju¿ istnieje! Zast±piæ?
 ; \"%s\" already exists! Replace?
 ;
 STR_SELECT_UNPROTECT
-\nWybierz \"Odbezpiecz\" aby ustawiê bit kasowania.
+\nWybierz \"Odbezpiecz\" aby ustawiæ bit kasowania.
 ; \nSelect Unprotect to set the deletion bit.
 ;
 STR_AREXX_NOT_RUNNING
@@ -86,7 +86,7 @@ Nie znaleziono serwera ARexx'a!
 ; ARexx server not found!
 ;
 STR_ENTER_AREXX_COMMAND
-Podaj komendë ARexx'a
+Podaj komendê ARexx'a
 ; Enter ARexx command
 ;
 STR_ENTER_NEW_CD
@@ -94,39 +94,39 @@ Podaj nowy katalog
 ; Enter new current directory
 ;
 STR_SCANNING_DEVICE_LIST
-Skanujë listë urzâdzeï...
+Skanujê listê urz±dzeñ...
 ; Scanning device list...
 ;
 STR_FOUND_A_MATCH
-Znalazîem plik \"%s\" w katalogu\n\"%s\"\nUdaê sië tam?
+Znalaz³em plik \"%s\" w katalogu\n\"%s\"\nUdaæ siê tam?
 ; Found the file \"%s\" in the directory\n\"%s\"\nShall I go there?
 ;
 STR_BUFFERS_CLEARED
-Bufory aktualnie nie wyôwietlane zostaîy wyczyszczone.
+Bufory aktualnie nie wy¶wietlane zosta³y wyczyszczone.
 ; Buffers not currently displayed have been cleared.
 ;
 STR_DOS_ERROR_CODE
-Bîâd DOS-u nr: %ld
+B³±d DOS-u nr: %ld
 ; DOS error code %ld
 ;
 STR_ENTER_NEW_DISK_NAME
-Podaj nowâ nazwë
+Podaj now± nazwê
 ; Enter new disk name
 ;
 STR_ENTER_ASSIGN_NAME
-Podaj katalog do ponownego przypisania dla urzâdzenia
+Podaj katalog do ponownego przypisania dla urz±dzenia
 ; Enter directory to re-assign device
 ;
 STR_CANT_CANCEL_ASSIGN
-Nie moûna usunâê przypisania.
+Nie mo¿na usun±æ przypisania.
 ; Can't cancel assign.
 ;
 STR_ENTER_DEVICE_NAME
-Podaj nazwë urzâdzenia dla tego katalogu
+Podaj nazwê urz±dzenia dla tego katalogu
 ; Enter device name for this directory
 ;
 STR_ASSIGN_FAILED
-Próba utworzenia przypisania zakoïczona niepowodzeniem
+Próba utworzenia przypisania zakoñczona niepowodzeniem
 ; Assign failed
 ;
 STR_NO_DESTINATION_SELECTED
@@ -134,11 +134,11 @@ Nie wybrano katalogu docelowego!
 ; No destination directory selected!
 ;
 STR_CANT_COPY_DIR_TO_ITSELF
-Nie moûesz skopiowaê katalogu do niego samego!
+Nie mo¿esz skopiowaæ katalogu do niego samego!
 ; You can't copy a directory into itself!
 ;
 STR_SHOWING_FONT
-Pokazujë wybrany font...
+Pokazujê wybrany font...
 ; Showing selected font...
 ;
 STR_RUNNING_FILE
@@ -150,7 +150,7 @@ Odgrywam wybrany plik...
 ; Playing selected file...
 ;
 STR_SHOWING_FILE
-Pokazujë wybrany plik...
+Pokazujê wybrany plik...
 ; Showing selected file...
 ;
 STR_READING_SELECTED_FILE
@@ -158,43 +158,43 @@ Czytam wybrany plik...
 ; Reading selected file...
 ;
 STR_FOUND_A_MATCH_READ
-Znaleziono pasujâcy ciag w pliku\n\"%s\"\nCzy mam wyôwietliê caîy plik?
+Znaleziono pasuj±cy ciag w pliku\n\"%s\"\nCzy mam wy¶wietliæ ca³y plik?
 ; Found a match in the file\n\"%s\"\nShall I read the file?
 ;
 STR_CONFIG_CHANGED_QUIT
-Zmieniîeô konfiguracjë programu.\nCzy na pewno chcesz skoïczyê pracë?
+Zmieni³e¶ konfiguracjê programu.\nCzy na pewno chcesz skoñczyæ pracê?
 ; You have modified the configuration.\nDo you really want to quit?
 ;
 STR_SAVING_CONFIG
-Zapisujë konfiguracjë...
+Zapisujê konfiguracjê...
 ; Saving configuration...
 ;
 STR_READING_CONFIG
-Odczytujë konfiguracjë...
+Odczytujê konfiguracjê...
 ; Reading configuration...
 ;
 STR_CONFIG_CHANGED_LASTSAVED
-Zmieniîeô konfiguracjë.\nCzy chcesz wczytaê ostatnio zapisane ustawienia?
+Zmieni³e¶ konfiguracjê.\nCzy chcesz wczytaæ ostatnio zapisane ustawienia?
 ; You have modified the configuration.\nReally load the last-saved settings?
 ;
 STR_CONFIG_CHANGED_DEFAULTS
-Zmodyfikowaîeô konfiguracjë.\nZapisaê przed odtworzeniem ustawieï domyôlnych?
+Zmodyfikowa³e¶ konfiguracjê.\nZapisaæ przed odtworzeniem ustawieñ domy¶lnych?
 ; You have modified the configuration.\nSave before restoring defaults?
 ;
 STR_HELP_NOT_AVAILABLE
-Dla tej funkcji pomoc jest niedostëpna!
+Dla tej funkcji pomoc jest niedostêpna!
 ; Help not available for that function!
 ;
 STR_SCANNING_TREE
-Skanujë strukturë katalogu...
+Skanujê strukturê katalogu...
 ; Scanning directory tree...
 ;
 STR_ENTER_A_STRING
-Podaj ciâg
+Podaj ci±g
 ; Enter a string
 ;
 STR_PLEASE_CHOOSE
-Proszë wybraê
+Proszê wybraæ
 ; Please choose
 ;
 STR_COMMENTING
@@ -222,7 +222,7 @@ tworzenia
 ; creating
 ;
 STR_CANT_OVERCOPY_FILES
-Nie moûesz skopiowaê tych plików na nie same!
+Nie mo¿esz skopiowaæ tych plików na nie same!
 ; You can't copy these files over themselves!
 ;
 STR_INTERROGATING_FILES
@@ -230,11 +230,11 @@ Sprawdzam typ pliku...
 ; Interrogating files...
 ;
 STR_NOT_IDENTIFIED
-%s nie moûe byê zidentyfikowany.
+%s nie mo¿e byæ zidentyfikowany.
 ; %s could not be identified.
 ;
 STR_LOADING_CONFIG
-Wczytujë konfiguracjë programu...
+Wczytujê konfiguracjê programu...
 ; Loading configuration program...
 ;
 STR_WAITING_FOR_PORT
@@ -242,27 +242,27 @@ Czekam na port programu konfiguracyjnego...
 ; Waiting for configuration port...
 ;
 STR_CONFIG_NOT_FOUND
-Program konfiguracyjny nie znaleziony/nie moûe byê wczytany.
+Program konfiguracyjny nie znaleziony/nie mo¿e byæ wczytany.
 ; Configuration program not found/could not be loaded.
 ;
 STR_ALIEN_WINDOWS
-Na ekranie Directory Opusa sâ otwarte inne okna.\nWybierz Poniechaj i zamknij je sam lub wybierz Zamknij,\na wtedy Directory Opus zamknie je za Ciebie (NIEBEZPIECZNE!)
-; There are alien windows open on the Directory Opus screen.\nSelect Cancel and then close them yourself, or select Close\nand Directory Opus will close them for you (DANGER!)
+Na ekranie Directory Opusa s± otwarte inne okna.\nZamknij wszystkie okna i wybierz Ponów,\nlub wybierz Poniechaj aby powróciæ do Directory Opusa.
+; There are visitor windows open on the Directory Opus screen.\nClose the all visitor windows and select Retry\n or select Cancel to return to Directory Opus.
 ;
 STR_REALLY_DELETE
-Czy chesz skasowaê wybrane elementy?
+Czy chcesz skasowaæ wybrane elementy?
 ; Do you really wish to delete selected entries?
 ;
 STR_WISH_TO_DELETE
-Czy chcesz skasowaê \"%s\"?
+Czy chcesz skasowaæ \"%s\"?
 ; Do you really wish to delete \"%s\"?
 ;
 STR_NOT_EMPTY
-\"%s\" nie jest pusty! Skasowaê?
+\"%s\" nie jest pusty! Skasowaæ?
 ; \"%s\" is not empty! Delete?
 ;
 STR_ENTER_NEW_NAME
-Podaj nowâ nazwë
+Podaj now± nazwê
 ; Enter new name
 ;
 STR_RENAMING
@@ -270,7 +270,7 @@ zmieniania nazwy
 ; renaming
 ;
 STR_ENTER_NEW_NAME_MOVE
-Podaj nowâ nazwë dla przenoszonego pliku
+Podaj now± nazwê dla przenoszonego pliku
 ; Enter new name for moved file
 ;
 STR_MOVING
@@ -278,15 +278,15 @@ przenoszenia
 ; moving
 ;
 STR_ENTER_NEW_NAME_CLONE
-Podaj nazwë dla sklonowanego elementu
+Podaj nazwê dla sklonowanego elementu
 ; Enter name for cloned entry
 ;
 STR_SIZES_NOT_KNOWN
-Wielkoôci wybranych katalogów sâ nieznane.\nObliczyê wielkoôci tych katalogów?
+Wielko¶ci wybranych katalogów s± nieznane.\nObliczyæ wielko¶ci tych katalogów?
 ; Sizes are not known for some selected directories.\nPerform a byte count on these directories?
 ;
 STR_ENTRIES_MAY_NOT_FIT
-Wybrane elementy prawdopodobnie nie zmieszczâ sië\nw miejscu przeznaczenia. Kontynuowaê kopiowanie?
+Wybrane elementy prawdopodobnie nie zmieszcz± siê\nw miejscu przeznaczenia. Kontynuowaæ kopiowanie?
 ; Selected entries will probably not fit in destination.\nContinue with the copy?
 ;
 STR_ENTER_HUNT_PATTERN
@@ -298,7 +298,7 @@ Przykro mi! Nie znaloziono pliku!
 ; Sorry! File could not be found!
 ;
 STR_FOUND_MATCHING_FILES
-Znaleziono %ld pasujâcych plików.
+Znaleziono %ld pasuj±cych plików.
 ; Found %ld matching files.
 ;
 STR_ADDING_ICON
@@ -314,27 +314,27 @@ Podaj komentarz
 ; Enter comment
 ;
 STR_CANNOT_CLOSE_SCREEN
-Nie moûna zamknâê ekranu poniewaû\nsâ na nim otwarte obce okna.\nPoczekam aû zostanâ one zamkniëte.
-; I cannot close the screen because\nthere are alien windows opened on it.\nI'll wait quietly until they are closed
+Nie mo¿na zamkn±æ ekranu poniewa¿\ns± na nim otwarte obce okna.\nPoczekam cichutko a¿ zostan± one zamkniête.
+; I cannot close the screen because\nthere are visitor windows opened on it.\nI'll wait quietly until they are closed
 ;
 STR_ENTER_PASSWORD
-Podaj hasîo
+Podaj has³o
 ; Enter password
 ;
 STR_ENTER_DATE_AND_TIME
-Podaj datë i czas (puste = aktualnie)
+Podaj datê i czas (puste = aktualnie)
 ; Enter date and time (blank for current)
 ;
 STR_ENTER_SEARCH_STRING
-Podaj szukany ciâg
+Podaj szukany ci±g
 ; Enter search string
 ;
 STR_RENAME_REQ
-Zmieï _nazwë
+Zmieñ _nazwê
 ; Re_name
 ;
 STR_STRING_NOT_FOUND
-Przykro mi! Ciâg nie zostaî znaleziony!
+Przykro mi! Ci±g nie zosta³ znaleziony!
 ; Sorry! String could not be found!
 ;
 STR_MATCHED_FILES
@@ -342,11 +342,11 @@ Dopasowano do %ld plików.
 ; Matched in %ld files.
 ;
 STR_NO_SOURCE_SELECTED
-Nie zaznaczono  katalogu ûródîowego!
+Nie zaznaczono  katalogu ¿ród³owego!
 ; No source directory selected!
 ;
 STR_TEMPORARY_OUTPUT_FILE
-Tymczasowy plik wyjôciowy
+Tymczasowy plik wyj¶ciowy
 ; Temporary output file
 ;
 STR_ENTER_ARGUMENTS
@@ -354,11 +354,11 @@ Podaj argumenty
 ; Enter arguments
 ;
 STR_SELECT_FUNCTION
-Wybierz funkcjë do której potrzebujesz pomocy (ponownie HELP=poniechaj).
+Wybierz funkcjê do której potrzebujesz pomocy (ponownie HELP=poniechaj).
 ; Select function you need help with, or Help again to cancel.
 ;
 STR_CONFIG_CHANGED_LOAD
-Zmieniîeô konfigurajë programu.\nCzy chcesz wczytaê nowâ konfiguracjë?
+Zmieni³e¶ konfigurajê programu.\nCzy chcesz wczytaæ now± konfiguracjê?
 ; You have modified the configuration.\nReally load a new configuration file?
 ;
 STR_ABORTED
@@ -366,11 +366,11 @@ Przerwano.
 ; Aborted.
 ;
 STR_ENTER_DOS_ERROR_CODE
-Podaj kod bîëdu DOS-u
+Podaj kod b³êdu DOS-u
 ; Enter DOS error code
 ;
 STR_NO_HELP_FOR_ERROR
-Dla tego bîëdu pomoc jest niedostëpna!
+Dla tego b³êdu pomoc jest niedostêpna!
 ; Help not available for that error code!
 ;
 ;
@@ -378,14 +378,14 @@ Dla tego bîëdu pomoc jest niedostëpna!
 ;                              DOS error code 214 - Disk is write-protected"
 ;
 STR_ERROR_OCCURED
-Wystâpiî bîâd podczas %s \"%s\"\n%s
+Wyst±pi³ b³±d podczas %s \"%s\"\n%s
 ; An error occured %s \"%s\"\n%s
 ;
 ;
 ; Rename window
 ;
 STR_RENAME
-Zmieï nazwë
+Zmieñ nazwê
 ; Rename
 ;
 STR_AS
@@ -401,7 +401,7 @@ Czytam plik...
 ; Reading file...
 ;
 STR_COUNTING_LINES
-Liczë linie...
+Liczê linie...
 ; Counting lines...
 ;
 ; Built-in text viewer requesters
@@ -411,49 +411,49 @@ Skocz do linii
 ; Jump to which line?
 ;
 STR_JUMP_TO_PERCENTAGE
-Skocz do procent pliku
+Skocz do % pliku
 ; Jump to what percentage?
 ;
 ; Printer related errors
 ;
 STR_CANT_OPEN_PRINTER
-Problem z dostëpem do drukarki!
+Problem z dostêpem do drukarki!
 ; Can't open printer!
 ;
 STR_ERROR_PRINTING_FILE
-Bîâd podczas drukowania pliku! IoErr = %ld\n
+B³±d podczas drukowania pliku! IoErr = %ld\n
 ; Error printing file! IoErr = %ld\n
 ;
 STR_READY_PRINTER
-Drukarka gotowa, aby kontynuowaê wybierz \"OK\"
+Drukarka gotowa, aby kontynuowaæ wybierz \"OK\"
 ; Ready printer, and choose OKAY to continue
 ;
 STR_CANT_FIND_ICON
-Nie moûna znaleúê lub wczytaê ikonki dla tego pliku.
+Nie mo¿na znale¼æ lub wczytaæ ikonki dla tego pliku.
 ; Unable to find or load an icon for that file.
 ;
 STR_ENCRYPTING
-deszyfrujë
+deszyfrujê
 ; encrypting
 ;
 STR_REPLACE_ALL
-Zas_tâp wszystko
+Zas_t±p wszystko
 ; Replace _all
 ;
 STR_CONTINUE_WITH_SEARCH
-Czy chcesz kontynuowaê szukanie?
+Czy chcesz kontynuowaæ szukanie?
 ; Do you wish to continue with the search?
 ;
 STR_REALLY_QUIT
-Czy naprawdë chcesz skoïczyê pracë z programem?
+Czy naprawdê chcesz skoñczyæ pracê z programem?
 ; Do you really want to quit Directory Opus?
 ;
 STR_REALLY_PROCEED
-Czy chcesz kontynuowaê të operacjë?
+Czy chcesz kontynuowaæ tê operacjê?
 ; Do you really wish to proceed with this operation?
 ;
 STR_SELECT_SOURCE_DIR
-Wybierz katalog úródîowy
+Wybierz katalog ¼ród³owy
 ; Select the source directory
 ;
 STR_SELECT_DESTINATION_DIR
@@ -469,11 +469,11 @@ Wybierz katalog
 ; Select a directory
 ;
 STR_DEVICE_LIST_TITLE
-<Lista urzâdzeï>
+<Lista urz±dzeñ>
 ; <Device list>
 ;
 STR_DIR_NOT_AVAILABLE_TITLE
-<Katalog jest niedostëpny>
+<Katalog jest niedostêpny>
 ; <Directory not available>
 ;
 STR_BUFFER_LIST_TITLE
@@ -493,27 +493,27 @@ U_ruchom
 ; _Run
 ;
 STR_TRY_AGAIN
-Po_nów próbë
+Po_nów próbê
 ; _Try Again
 ;
 STR_RETRY
-Powtórz
-; Retry
+_Powtórz
+; _Retry
 ;
 STR_ABORT
-Przerwij
+P_rzerwij
 ; A_bort
 ;
 STR_REPLACE
-_Zastâp
+_Zast±p
 ; _Replace
 ;
 STR_MERGE
-_Seryjnej
+P_o³±cz
 ; _Merge
 ;
 STR_SKIP
-Po_miï
+Po_miñ
 ; _Skip
 ;
 STR_ALL
@@ -521,15 +521,15 @@ Wszys_tkie
 ; _All
 ;
 STR_REMOVE
-Usuï
+Usuñ
 ; Remove
 ;
 STR_QUIT
-S_koïcz
+S_koñcz
 ; _Quit
 ;
 STR_SAVE_QUIT
-Zapi_sz i skoïcz
+Zapi_sz i skoñcz
 ; _Save & quit
 ;
 STR_LOAD
@@ -541,7 +541,7 @@ Zapisz
 ; Save
 ;
 STR_DEFAULTS
-Domyôlne
+Domy¶lne
 ; Defaults
 ;
 STR_DELETE
@@ -587,15 +587,15 @@ Ikonka
 ; Icon
 ;
 STR_OLD_NEW_FILE_REPLACE
-\"%s\" juû istnieje! Zastâpiê?\n\n\
-Nowy  - wielkoôê: %9lld  data: %19s\n\
-Stary - wielkoôê: %9lld  data: %19s
+\"%s\" ju¿ istnieje! Zast±piæ?\n\n\
+Nowy  - wielko¶æ: %9lld  data: %19s\n\
+Stary - wielko¶æ: %9lld  data: %19s
 ; \"%s\" already exists! Replace?\n\n\
 ; New  -  Size : %9lld  Date : %19s\n\
 ; Old  -  Size : %9lld  Date : %19s
 ;
 STR_CUSTOM_LIST
-Lista wîasna
+Lista w³asna
 ; Custom list
 ;
 STR_ENTRIES_IN_TREE
@@ -607,7 +607,7 @@ STR_DIRS_IN_BUFFERS
 ; %ld directories in buffers
 ;
 STR_USER_ENTRIES
-%ld wpisów uûytkownika
+%ld wpisów u¿ytkownika
 ; %ld user-defined entries
 ;
 STR_UNICONIFY
@@ -615,11 +615,11 @@ Deikonifikuj
 ; Uniconify
 ;
 STR_CUSTPORT_NOT_FOUND
-Podany przez uûytkownika wîasny plik obsîugi\n\"%s\"\nnie zostaî znaleziony!
+Podany przez u¿ytkownika w³asny plik obs³ugi\n\"%s\"\nnie zosta³ znaleziony!
 ; User-specified custom handler port\n\"%s\"\ncould not be found!
 ;
 STR_CHECKFIT_STRING
-Wymaganych bajtów: %11qd   Wolnych bajtów: %11qd   Zmieôci sië: %.1f%%
+Wymaganych bajtów: %11lld   Wolnych bajtów: %11lld   Zmie¶ci siê: %.1f%%
 ; Bytes needed : %11lld   Bytes free : %11lld   Fit : %.1f%%
 ;
 STR_DIR_TREE
@@ -627,7 +627,7 @@ STR_DIR_TREE
 ; <Directory tree>
 ;
 STR_BUILDING_TREE
-Generujë strukturë katalogu...
+Generujê strukturê katalogu...
 ; Generating tree structure...
 ;
 STR_UNPROTECT_ALL
@@ -635,15 +635,15 @@ Odbezpiecz wszystko
 ; Unprotect all
 ;
 STR_READING_CHANGED_DIRECTORY
-Buforowany katalog zostaî zmieniony - odczytujë ponownie
+Buforowany katalog zosta³ zmieniony - odczytujê ponownie
 ; Buffered directory changed - re-reading
 ;
 STR_CREATING_DIRECTORY
-tworzë katalog
+tworzê katalog
 ; creating directory
 ;
 STR_UNABLE_TO_LOAD_MODULE
-Nie moûna wczytaê zewnëtrznego moduîu
+Nie mo¿na wczytaæ zewnêtrznego modu³u
 ; Unable to load external module
 ;
 ; Selecting by pattern (Accessed by position after first)
@@ -674,31 +674,27 @@ Bity
 ;
 ;
 STR_STARTING_PRINT_MODULE
-Uruchamiam moduî drukarki...
+Uruchamiam modu³ drukarki...
 ; Starting print module...
 ;
 STR_ABOUT
-%s\n\Na podstawie wersji GPL 4.12\n\
-modyfikacje: Jacek Rzeuski\n\
+%s\n\
+Na podstawie wersji GPL 4.12\n\
+Zmodyfikowanej przez Jacka Rzeuskiego\n\
 Copyright 1993-2006 Jonathan Potter\n\n\
-Amiga OS4 wersja kodowane i utrzymywane przez Joachim Birging\n\n\
+Wersja dla AmigaOS4 przygotowana i rozwijana przez Joachima Birginga\n\n\
 DirectoryOpus: %d.%d.%d\n\
 dopus.library: %ld.%ld\n\
-Compiled with: %s\n\
-Compilation date: %s\n\
-Compilation time: %s\n\n\
-Ten program jest darmowy; moûesz go rozpowszechniaê i/lub\n\
-modyfikowaê zgodnie z warunkami GNU General Public License\n\
-opublikowanymi przez Free Software Foundation; w wersji 2\n\
-licencji, lub (jeôli wolisz) zgodnie z dowolnâ póúniejszâ wersjâ.\n\n\
-Program ten jest rozpowszechniany z nadziejâ, iû okaûe sië uûyteczny,\n\
-ale BEZ ÛADNYCH GWARANCJI; nawet bez sugerowanej gwarancji\n\
-KUPIECKIEJ ani SPEÎNIENIA CZYICHKOLWIEK OCZEKIWAÏ.  Przeczytaj\n\
-GNU General Public License w celu uzyskania bliûszych informacji.\n\n\
-Wszyscy uûytkownicy Directory Opus 4 (wîâczajâc wersjë objëtâ\n\
-GPL) mogâ nabyê uaktualnienie do ostatniej wersji programu\n\
-Directory Opus po obniûonej cenie. Odwiedú\n\
-http://www.gpsoft.com.au po wiëcej informacji.
+Skompilowany przy wykorzystaniu: %s\n\
+Data kompilacji: %s\n\
+Godzina kompilacji: %s\n\n\
+Program ten zosta³ wydany na licencji GNU GPL\n\
+w wersji 2, lub (je¶li wolisz) zgodnie z dowoln± pó¼niejsz±.\n\
+Bli¿sze informacje znadziesz w pliku README.\n\n\
+Wszyscy u¿ytkownicy Directory Opusa 4 rozpowszechnianego na licencji GPL\n\
+mog± byæ upowa¿nieni do uaktualnienia do najnowszej wersji programu po\n\
+obni¿onej cenie.\n\
+Wiêcej informacji znajdziesz na stronie http://www.gpsoft.com.au.
 ; %s\n\
 ; Based on GPL release version 4.12\n\
 ; Modified by Jacek Rzeuski\n\
@@ -719,16 +715,16 @@ http://www.gpsoft.com.au po wiëcej informacji.
 ; Searching a string in a file
 ;
 STR_SEARCH_NO_CASE
-Traktuj maîe i wielkie litery tak samo
+Nie rozró¿niaj wielko¶ci znaków
 ; Case insensitive
 ; Treat upper and lower case as the same
 ;
 STR_SEARCH_WILD
-Uûywaj \"?\" jako znaku zastëpczego
+U¿ywaj \"?\" jako znaku zastêpczego
 ; Recognise ? as a wildcard character
 ;
 STR_SEARCH_ONLYWORD
-Dopasuj tylko caîe, niepodzielone sîowa
+Ca³e s³owa
 ; Whole words
 ; Only match on whole, unbroken words
 ;
@@ -765,7 +761,7 @@ PAM:
 ; Used to describe the keyboard shortcut for some function
 ;
 STR_KEY
-Wywoîanie:
+Wywo³anie:
 ; Key :
 ;
 ;
@@ -783,7 +779,7 @@ UDTBSPQ
 ; UDTBSPQ
 ;
 STR_TEXT_VIEWER_TITLE
-Directory Opus - przeglâdarka tekstu
+Directory Opus - przegl±darka tekstu
 ; Directory Opus Text Viewer
 ;
 ;
@@ -802,15 +798,15 @@ Wszystkie
 ; All bits
 ;
 STR_PROTECT_NONE
-Ûaden
+¯aden
 ; None
 ;
 STR_PROTECT_TOGGLE
-Przeîâcz
+Prze³±cz
 ; Toggle
 ;
 STR_PROTECT_REVERT
-Przywróê
+Przywróæ
 ; Revert
 ;
 STR_PROTECT_OLD
@@ -858,7 +854,7 @@ STR_PROTECT_DELETED
 ; _Delete
 ;
 STR_FILE_REQUEST
-Ûâdanie pliku
+¯±danie pliku
 ; File request
 ;
 STR_BUTTON_STRIP
@@ -874,7 +870,7 @@ T
 ;  Y
 ;
 STR_FTYPE_DEFAULT
-Domyôlny
+Domy¶lny
 ; Default
 ;
 STR_FTYPE_UNKNOWN
@@ -882,11 +878,11 @@ Nieznany typ pliku
 ; Unknown file type
 ;
 STR_MULTI_DRAG
-Przeciâganie wielu plików - %ld plików zaznaczonych
+Przeci±ganie wielu plików - %ld plików zaznaczonych
 ; Multi-drag - %ld files selected
 ;
 STR_PRESS_MOUSE_BUTTON
-Naciônij lewy przycisk myszki aby kontynuowaê...
+Naci¶nij lewy przycisk myszki aby kontynuowaæ...
 ; Press left mouse button to continue...
 ;
 STR_ERROR_ERROR_HELP
@@ -894,11 +890,11 @@ Pomoc
 ; Error help
 ;
 STR_SKIP_ALL
-Pomiï wszyst_ko
+Pomiñ wszyst_ko
 ; S_kip all
 ;
 STR_PARENT_MULTI
-Nadrzëdne i przypisania do wielu katalogów...
+Nadrzêdne i przypisania do wielu katalogów...
 ; Parents and Multi-Assigns...
 ;
 STR_OPENING_ARCHIVE
@@ -916,7 +912,7 @@ Nazwy
 ; Name
 ;
 STR_FILE_SIZE
-Wielkoôci
+Wielko¶ci
 ; Size
 ;
 STR_PROTECTION_BITS
@@ -936,7 +932,7 @@ Typu pliku
 ; File type
 ;
 STR_OWNER
-Wîaôciciela
+W³a¶ciciela
 ; Owner
 ;
 STR_GROUP
@@ -948,41 +944,41 @@ Nowe bity protekcji
 ; Net protection bits
 ;
 STR_REVERSE_ORDER
-Porzâdek odwrotny
+Porz±dek odwrotny
 ; Reverse order
 ;
 STR_SIZE_AS_KMG
-Wielkoôci w formacie K/M/G
+Wielko¶ci w formacie K/M/G
 ; Sizes in K/M/G format
 ;
 ;
 ;
 STR_BRING_TO_FRONT
-_Przenieô na wierzch
+_Przenie¶ na wierzch
 ; _Bring to front
 ;
 STR_REPLACE_DIR_WITH_FILE
-\"%s\" juû istnieje! Zastâpiê?\n\n\
-Nowy  - wielkoôê: %9lld  data: %19s\n\
-Stary -                    data : %19s
+\"%s\" ju¿ istnieje! Zast±piæ?\n\n\
+Nowy  - wielko¶æ: %9lld  data: %19s\n\
+Stary -                      data : %19s
 ; \"%s\" already exists! Replace?\n\n\
 ; New  -  Size : %9lld  Date : %19s\n\
 ; Old  -                  Date : %19s
 ;
 STR_REPLACE_FILE_WITH_DIR
-\"%s\" juû istnieje! Zastâpiê?\n\n\
-Nowy  -                    data: %19s\n\
-Stary - wielkoôê: %9lld  data: %19s
+\"%s\" ju¿ istnieje! Zast±piæ?\n\n\
+Nowy  -                      data: %19s\n\
+Stary - wielko¶æ: %9lld  data: %19s
 ; \"%s\" already exists! Replace?\n\n\
 ; New  -                  Date : %19s\n\
 ; Old  -  Size : %9lld  Date : %19s
 ;
 STR_OPERATION_NOT_SUPPORTED
-Nieobsîugiwana operacja
+Nieobs³ugiwana operacja
 ; Operation not supported
 ;
 STR_QUERY_REMOVE_ASSIGN
-Czy chcesz usunâê przypisanie \"%s\"?
+Czy chcesz usun±æ przypisanie \"%s\"?
 ; Do you really wish to remove \"%s\" assign?
 ;
 ; Pop-up menu (2/2)
@@ -1004,7 +1000,7 @@ Alfanumerycznie
 ; Plain alphanumeric
 ;
 STR_SORTDEC
-Rozpoznawaj dziesiëtne
+Rozpoznawaj dziesiêtne
 ; Recognize decimals
 ;
 STR_SORTHEX
@@ -1012,7 +1008,7 @@ Rozpoznawaj szesnastkowe
 ; Recognize hexadecimals
 ;
 STR_SORTBY
-Sortuj wedîug
+Sortuj wed³ug
 ; Sort by
 ;
 STR_NAMESORT_MENU
@@ -1038,7 +1034,7 @@ Wszys_tkie
 ; Experimental (enter "Makelink" in the ARexx window to see these)
 ;
 STR_ENTER_MAKELINK_PARAMS
-Podaj parametry odnoônika
+Podaj parametry odno¶nika
 ; Enter link parameters
 ;
 STR_MAKELINK_TYPE_SOFT
@@ -1054,11 +1050,11 @@ Rodzaj
 ; Type
 ;
 STR_MAKELINK_NAME
-Nazwa odnoônika
+Nazwa odno¶nika
 ; Link name
 ;
 STR_MAKELINK_DESTINATION
-Katalog docelowy odnoônika
+Katalog docelowy odno¶nika
 ; Link destination
 ;
 STR_PROTECT_CANCEL
@@ -1066,7 +1062,7 @@ Ponie_chaj
 ; _Cancel
 ;
 STR_EXTRACT_ARCHIVE
-Wyodr?bnianie archiwum...
+Wypakowywanie archiwum...
 ; Extracting archive...
 ;
 ; Directory Protect, Comment, DateStamp options
@@ -1076,24 +1072,24 @@ Komentarz
 ; Comment
 ;
 STR_DIR_PROTECT
-Zabezpieczania
+Bity protekcji
 ; Protect
 ;
 STR_DIR_DATESTAMP
-Data
+Znacznik czasowy
 ; DateStamp
 ;
 STR_DIR_ALL
-Katalog i _Zawartos?
+_Katalogi i zawarto¶æ
 ; Directory & _Contents
 ;
 STR_DIR_DIR
-Tylko _Katalog
+_Tylko katalogi
 ; _Directory Only
 ;
 STR_DIR_MESSAGE
-%s tylko katalogu \"%s\"\n\n\
-LUB katalog i wszystkie tresci?
+%s tylko katalog \"%s\"\n\n\
+czy katalog razem z ca³± zawarto¶ci±?
 ; %s directory \"%s\" only\n\n\
 ; OR directory and all contents?
 ;

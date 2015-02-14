@@ -1,10 +1,10 @@
-## version $VER: Dopus4_Config.catalog 4.0 (21.11.2012)
+## version $VER: Dopus4_Config.catalog 4.0 (14.02.2015) (c) Mariusz Danilewicz <mandi@interia.pl>
 ## language polish
-## codeset 0
+## codeset 5
 ;
 ;#basename Dopus4_Config
 ;#language english
-;#version 3
+;#version 4
 ;
 ; DOpus4_Config.cd - ConfigOpus catalog description file
 ;
@@ -14,11 +14,11 @@
 ;*** Messages on quit
 ;
 STR_REALLY_DISCARD_CONFIG
-Czy chcesz porzuciê\n aktualne ustawienia?
+Czy chcesz porzuciæ\n aktualne ustawienia?
 ; Do you really want to discard the\ncurrent configuration settings?
 ;
 STR_EXIT_WITHOUT_SAVING
-Czy chcesz wyjôê bez\nzapisania aktualnych ustawieï?
+Czy chcesz wyj¶æ bez\nzapisania aktualnych ustawieñ?
 ; Do you really want to exit without\nsaving the current configuration settings?
 ;
 ;
@@ -37,7 +37,7 @@ Konfiguracja menu
 ; Menu configuration screen
 ;
 STR_DRIVE_SCREEN
-Konfiguracja przycisków urzâdzeï
+Konfiguracja przycisków urz±dzeñ
 ; Drive button configuration screen
 ;
 STR_FILETYPE_SCREEN
@@ -53,11 +53,11 @@ Konfiguracja systemu
 ; System configuration screen
 ;
 STR_HOTKEYS_SCREEN
-Konfiguracja wywoîaï
+Konfiguracja wywo³añ
 ; Global hotkeys configuration screen
 ;
 STR_MAIN_MENU
-Menu gîówne
+Menu g³ówne
 ; Main Menu
 ;
 ;
@@ -86,7 +86,7 @@ Poniechaj
 ;*** Operation/List format (1/5)
 ;
 STR_AVAILABLE_DISPLAY_ITEMS
-Dostëpne elementy...
+Dostêpne elementy...
 ; Available display items...
 ;
 STR_SELECTED_DISPLAY_ITEMS
@@ -94,7 +94,7 @@ Wybrane elementy...
 ; Selected display items...
 ;
 STR_DISPLAYED_LENGTHS
-Wyôwietlane dîugoôci...
+Wy¶wietlane d³ugo¶ci...
 ; Displayed lengths...
 ;
 STR_CHECK_INDICATES_SORT
@@ -109,47 +109,47 @@ Oddzielanie wpisów...
 ;*** System/Hotkey (1/2)
 ;
 STR_UNICONIFY_HOTKEY
-Wywoîanie deikonifikacji/aktywacji
+Wywo³anie deikonifikacji/aktywacji
 ; Uniconify/activate hotkey
 ;
 ;
 ;*** System/Icons (1/3)
 ;
 STR_PROJECTS_DEFAULT_TOOL
-Domyôlne narzëdzie projektów...
+Domy¶lne narzêdzie projektów...
 ; Project's Default Tool...
 ;
 ;
 ;*** General purpose file/directory requester titles
 ;
 STR_SELECT_DESIRED_FILE
-Wybierz ûâdany plik
+Wybierz ¿±dany plik
 ; Select the desired file
 ;
 STR_SELECT_DESIRED_DIRECTORY
-Wybierz ûâdany katalog
+Wybierz ¿±dany katalog
 ; Select the desired directory
 ;
 STR_SELECT_DESIRED_FONT
-Wybierz ûâdany czcionkë i jej wielkoôê
+Wybierz ¿±dany czcionkê i jej wielko¶æ
 ; Select the desired font and size
 ;
 ;
 ;*** Hotkey edit screen
 ;
 STR_HOTKEY_USCORE
-_Wywoîanie
+_Wywo³anie
 ; _Hotkey
 ;
 ;
 ;*** Configuration/Buttons - messages
 ;
 STR_NEW_GADGET_BANKS_APPENDED
-Nowy bank przycisków dodano do juû istniejâcych.
+Nowy bank przycisków dodano do ju¿ istniej±cych.
 ; New button banks appended to existing ones.
 ;
 STR_DEFAULT_GADGET_BANKS_APPENDED
-Domyôlny bank przycisków zostaî dodany do juû istniejâcych.
+Domy¶lny bank przycisków zosta³ dodany do ju¿ istniej±cych.
 ; Default button banks appended to existing ones.
 ;
 STR_NO_GADGET_BANKS_CONFIGURED
@@ -161,7 +161,7 @@ Przycisk skasowany.
 ; Button deleted.
 ;
 STR_SELECT_GADGET_TO_COPY
-Wybierz pozycjë przycisku do której chcesz skopiowaê definicjë.
+Wybierz pozycjê przycisku do której chcesz skopiowaæ definicjê.
 ; Select the button position to copy the original button to.
 ;
 STR_SELECT_GADGET_TO_SWAP
@@ -169,7 +169,7 @@ Wybierz drugi przycisk do zamiany.
 ; Select the button to swap with the first button.
 ;
 STR_SELECT_A_GADGET_TO_COPY
-Wybierz przycisk którego definicjë chcesz skopiowaê.
+Wybierz przycisk którego definicjê chcesz skopiowaæ.
 ; Select a button to copy.
 ;
 STR_SELECT_FIRST_GADGET_TO_SWAP
@@ -181,11 +181,11 @@ Edycja przycisków
 ; Button edit screen
 ;
 STR_ENTER_BANK_TO_COPY
-Podaj numer banku do którego chcesz skopiowaê aktualny bank.\nJeôli podany bank nie istnieje, nowy zostanie utworzony.
+Podaj numer banku do którego chcesz skopiowaæ aktualny bank.\nJe¶li podany bank nie istnieje, nowy zostanie utworzony.
 ; Enter bank number to copy this bank to. \nIf this bank does not exist a new bank will be created.
 ;
 STR_BANK_ALREADY_EXISTS
-Wybrany bank juû istnieje!\nCzy chcesz go zastâpiê?
+Wybrany bank ju¿ istnieje!\nCzy chcesz go zast±piæ?
 ; Selected bank already exists! Do you really\nwant to overwrite this bank?
 ;
 STR_GADGET_BANK_COPIED
@@ -205,11 +205,11 @@ Banki przycisków zamieniono.
 ; Button banks swapped.
 ;
 STR_ONLY_BANK_CONFIGURED
-To jest jedyny skonfigurowany bank przycisków!\nCzy chcesz go skasowaê?
+To jest jedyny skonfigurowany bank przycisków!\nCzy chcesz go skasowaæ?
 ; This is the only button bank configured!\nDo you really want to delete this button bank?
 ;
 STR_REALLY_DELETE_BANK
-Czy chcesz skasowaê ten bank przycisków?
+Czy chcesz skasowaæ ten bank przycisków?
 ; Do you really want to delete this button bank?
 ;
 STR_BANK_DELETED
@@ -229,7 +229,7 @@ Konfiguracja przycisków - brak skonfigurowanego banku
 ; Button configuration screen - no banks configured
 ;
 STR_NO_MEMORY_FOR_NEW_BANK
-Nie moûna przydzieliê pamiëci dla nowego banku!
+Nie mo¿na przydzieliæ pamiêci dla nowego banku!
 ; Unable to allocate memory for new bank!
 ;
 STR_NEW_BANK_CREATED
@@ -244,11 +244,11 @@ Nowe menu wczytane.
 ; New menus loaded.
 ;
 STR_DEFAULT_MENUS_LOADED
-Domyôlne menu wczytane.
+Domy¶lne menu wczytane.
 ; Default menus loaded.
 ;
 STR_ENTER_MENU_TITLE
-Podaj tytuî menu.
+Podaj tytu³ menu.
 ; Enter menu title.
 ;
 STR_MENU_ITEM_DELETED
@@ -260,7 +260,7 @@ Element menu wstawiony.
 ; Menu item inserted.
 ;
 STR_REALLY_DELETE_THIS_MENU
-Czy chcesz skasowaê to menu?
+Czy chcesz skasowaæ to menu?
 ; Do you really want to delete this menu?
 ;
 STR_MENU_DELETED
@@ -268,11 +268,11 @@ Menu skasowane.
 ; Menu deleted.
 ;
 STR_MENU_SORTED
-Menu uporzâdkowane.
+Menu uporz±dkowane.
 ; Menu sorted.
 ;
 STR_SELECT_MENU_TO_COPY
-Wybierz element menu do którego chcesz skopiowaê definicjë.
+Wybierz element menu do którego chcesz skopiowaæ definicjê.
 ; Select an item in the menu to copy the original menu to.
 ;
 STR_SELECT_MENU_TO_SWAP
@@ -280,11 +280,11 @@ Wybierz element w menu do zamienienia.
 ; Select an item in the menu to swap with the first.
 ;
 STR_SELECT_ITEM_TO_COPY
-Wybierz pozycjë elementu do którego chcesz skopiowaê definicjë.
+Wybierz pozycjê elementu do którego chcesz skopiowaæ definicjê.
 ; Select item position to copy the original menu item to.
 ;
 STR_SELECT_ITEM_TO_SWAP
-Wubierz element menu z którym chcesz zamieniê.
+Wubierz element menu z którym chcesz zamieniæ.
 ; Select menu item to swap with the first item.
 ;
 STR_MENU_ITEM_EDIT_SCREEN
@@ -304,11 +304,11 @@ Wybierz element w menu do skasowania.
 ; Select an item in the menu to delete.
 ;
 STR_SELECT_ITEM_IN_MENU_TO_SORT
-Wybierz element w menu do uporzâdkowania.
+Wybierz element w menu do uporz±dkowania.
 ; Select an item in the menu to sort.
 ;
 STR_SELECT_ITEM_TO_INSERT_BEFORE
-Wybierz PRZED którym elementem menu chcesz dodaê nowy element.
+Wybierz PRZED którym elementem menu chcesz dodaæ nowy element.
 ; Select the menu item to insert the new item BEFORE.
 ;
 STR_SELECT_MENU_ITEM_TO_COPY
@@ -341,18 +341,18 @@ Skrót _klaw.
 ;*** Another common string
 ;
 STR_HOTKEY
-Wywoîanie
+Wywo³anie
 ; Hotkey
 ;
 ;
 ;*** File requester titles for edit screens
 ;
 STR_ARGUMENT_CONTROL_SEQUENCES
-Lista dostëpnych funkcji...
+Lista dostêpnych funkcji...
 ; List of available functions...
 ;
 STR_AVAILABLE_COMMANDS
-Lista dostëpnych poleceï...
+Lista dostêpnych poleceñ...
 ; List of available commands...
 ;
 ;
@@ -363,109 +363,109 @@ Pierwszy plan
 ; Foreground
 ;
 STR_BACKGROUND
-Tîo
+T³o
 ; Background
 ;
 STR_DROP_A_TOOL_HERE
-Upuôê tu narzëdzie!
+Upu¶æ tu narzêdzie!
 ; Drop a tool here!
 ;
 STR_NEW_DRIVE_BANKS_LOADED
-Nowy bank przycisków napëdów zostaî wczytany.
+Nowy bank przycisków napêdów zosta³ wczytany.
 ; New drive banks loaded.
 ;
 STR_DEFAULT_DRIVE_BANKS_RESET
-Przywrócono domyôlny bank urzâdzeï.
+Przywrócono domy¶lny bank urz±dzeñ.
 ; Default drive banks reset.
 ;
 STR_DRIVE_GADGET_DELETED
-Przycisk urzâdzenia skasowany.
+Przycisk urz±dzenia skasowany.
 ; Drive button deleted.
 ;
 STR_SELECT_DRIVE_TO_COPY_TO
-Gdzie chcesz skopiowaê przycisk napëdu?
+Gdzie chcesz skopiowaæ przycisk napêdu?
 ; Select the drive position to copy the original drive button to.
 ;
 STR_SELECT_DRIVE_TO_SWAP_WITH_FIRST
-Z którym przyciskiem urzâdzenia chcesz zamieniê?
+Z którym przyciskiem urz±dzenia chcesz zamieniæ?
 ; Select the drive button to swap with the first button.
 ;
 STR_SELECT_DRIVE_BANK_TO_COPY_TO
-Do którego banku urzâdzeï chcesz skopiowaê?
+Do którego banku urz±dzeñ chcesz skopiowaæ?
 ; Select a drive button in the bank to copy the original bank to.
 ;
 STR_SELECT_DRIVE_BANK_TO_SWAP_WITH_FIRST
-Z którym bankiem urzâdzeï chcesz zamieniê?
+Z którym bankiem urz±dzeñ chcesz zamieniæ?
 ; Select a drive button in the bank to swap with the first bank.
 ;
 STR_REALLY_DELETE_DRIVE_BANK
-Czy naprawdë chcesz skasowaê ten bank urzâdzeï?
+Czy naprawdê chcesz skasowaæ ten bank urz±dzeñ?
 ; Do you really want to delete this drive bank?
 ;
 STR_PATH
-Scieûka
+Scie¿ka
 ; _Path
 ;
 STR_SYSTEM_DEVICES_LISTED
-Lista urzâdzeï systemowych.
+Lista urz±dzeñ systemowych.
 ; System devices listed.
 ;
 STR_SELECT_DRIVE_BANK_TO_COPY
-Który bank urzâdzeï chcesz skopiowaê?
+Który bank urz±dzeñ chcesz skopiowaæ?
 ; Select a drive button in the bank to copy.
 ;
 STR_SELECT_DRIVE_BANK_TO_SWAP
-Który bank urzâdzeï chcesz zamieniê?
+Który bank urz±dzeñ chcesz zamieniæ?
 ; Select a drive button in the first bank to swap.
 ;
 STR_SELECT_DRIVE_BANK_TO_DELETE
-Który bank urzâdzeï chcesz skasowaê?
+Który bank urz±dzeñ chcesz skasowaæ?
 ; Select a drive button in the bank to delete.
 ;
 STR_SELECT_DRIVE_BANK_TO_SORT
-Który bank urzâdzeï chcesz posortowaê?
+Który bank urz±dzeñ chcesz posortowaæ?
 ; Select a drive button in the bank to sort.
 ;
 STR_SELECT_DRIVE_GADGET_TO_COPY
-Który przycisk urzâdzenia chesz skopiowaê?
+Który przycisk urz±dzenia chesz skopiowaæ?
 ; Select a drive button to copy.
 ;
 STR_SELECT_DRIVE_GADGET_TO_SWAP
-Który przycisk urzâdzenia chesz zamieniê?
+Który przycisk urz±dzenia chesz zamieniæ?
 ; Select the first drive button to swap.
 ;
 STR_SELECT_DRIVE_GADGET_TO_DELETE
-Który przycisk urzâdzenia chesz skasowaê?
+Który przycisk urz±dzenia chesz skasowaæ?
 ; Select a drive button to delete.
 ;
 ;
 ;*** Filetype configuration screen - messages
 ;
 STR_NEW_FILETYPES_MERGED
-Nowy typ pliku poîâczono z istniejâcym.
+Nowy typ pliku po³±czono z istniej±cym.
 ; New filetypes merged with existing ones.
 ;
 STR_DEFAULT_FILETYPES_MERGED
-Standardowy typ pliku poîâczono z istniejâcym.
+Standardowy typ pliku po³±czono z istniej±cym.
 ; Default filetypes merged with existing ones.
 ;
 ;
 ;*** File classes (1/2)
 ;
 STR_REALLY_DELETE_THIS_CLASS
-Czy chcesz skasowaê tâ klasë?
+Czy chcesz skasowaæ t± klasê?
 ; Do you really want to delete this class?
 ;
 STR_FILE_CLASS_DELETED
-Klasa pliku zostaîa skasowana.
+Klasa pliku zosta³a skasowana.
 ; File class deleted.
 ;
 STR_SELECT_CLASS_FILE_TO_LOAD
-Wybierz klasë pliku do wczytania
+Wybierz klasê pliku do wczytania
 ; Select the class file to load
 ;
 STR_ENTER_NAME_TO_SAVE_CLASSES
-Podaj nazwë klasy do zapisu
+Podaj nazwê klasy do zapisu
 ; Enter a name to save the file classes
 ;
 STR_SELECT_CLASSES_TO_IMPORT
@@ -473,43 +473,43 @@ Wybierz plik z klasami do zaimportowania
 ; Select file classes to import
 ;
 STR_ERASE_ALL_CLASSES
-Czy chcesz usunâê wszystkie klasy plików?
+Czy chcesz usun±æ wszystkie klasy plików?
 ; Do you really wish to erase all file classes?
 ;
 STR_EXIT_WITHOUT_SAVING_CLASSES
-Czy chcesz wyjôê z tej sekcji bez\nzapisania zmian?
+Czy chcesz wyj¶æ z tej sekcji bez\nzapisania zmian?
 ; Do you really wish to exit this section without\nsaving changes made to the file classes?
 ;
 STR_REDEFINE_EXISTING_CLASS_ACTION
-Dla tego pliku klas juû zdefiniowano akcje.\nCzy chcesz kontynuowaê?
+Dla tego pliku klas ju¿ zdefiniowano akcje.\nCzy chcesz kontynuowaæ?
 ; That file class already has an action defined\nfor it. Do you wish to continue?
 ;
 STR_DEFAULT_ACTION_CAN_NOT_BE_MOVED
-Standardowe dziaîania nie mogâ zostaê przeniesione.
+Standardowe dzia³ania nie mog± zostaæ przeniesione.
 ; The default action can not be moved.
 ;
 STR_CLASS_ACTIONS_SWAPPED
-Dziaîania dla klasy zamieniono.
+Dzia³ania dla klasy zamieniono.
 ; Class actions swapped.
 ;
 STR_SELECT_ACTION_TO_SWAP
-Wybierz pierwsze dziaîanie do zamiany.
+Wybierz pierwsze dzia³anie do zamiany.
 ; Select the first action to swap.
 ;
 STR_SELECT_ACTION_TO_SWAP_WITH_FIRST
-Wybierz drugie dziaîanie do zamiany.
+Wybierz drugie dzia³anie do zamiany.
 ; Select the second action to swap with the first.
 ;
 STR_SELECT_ACTION_TO_DELETE
-Wybierz dziaîanie do skasowania.
+Wybierz dzia³anie do skasowania.
 ; Select an action to delete.
 ;
 STR_REALLY_DELETE_THIS_ACTION
-Czy chcesz skasowaê to dziaîanie?
+Czy chcesz skasowaæ to dzia³anie?
 ; Do you really want to delete this action?
 ;
 STR_ACTION_DELETED
-Dziaîanie skasowane.
+Dzia³anie skasowane.
 ; Action deleted.
 ;
 STR_FILETYPE_CLASS
@@ -523,17 +523,17 @@ Edycja klasy
 STR_FILE_CLASS_EDIT_SCREEN
 Edycja klas plików
 ; File class edit screen
-; 
+;
 STR_OPEN_FAILED
-Otwieranie nie powiodîo sië - bîâd DOSu nr. %ld\nPonowiê próbë?
+Otwieranie nie powiod³o siê - b³±d DOSu nr. %ld\nPonowiæ próbê?
 ; Open failed - DOS error code %ld\nTry again?
 ;
 STR_SAVE_FAILED
-Próba zapisu nie powiodîa sië - bîâd DOSu nr. %ld\nPonowiê próbë?
+Próba zapisu nie powiod³a siê - b³±d DOSu nr. %ld\nPonowiæ próbê?
 ; Save failed - DOS error code %ld\nTry again?
 ;
 STR_LIST_OF_FILETYPE_COMMANDS
-Lista poleceï identyfikacji plików...
+Lista poleceñ identyfikacji plików...
 ; List of file identification commands...
 ;
 STR_POSITION
@@ -541,7 +541,7 @@ Pozycja
 ; Position
 ;
 STR_OFFSET
-Przesuniëcie
+Przesuniêcie
 ; Offset
 ;
 ;
@@ -554,7 +554,7 @@ Plik nie znaleziony!
 ;*** Screen/Colors (1/3)
 ;
 STR_EXAMPLE
-Przykîad
+Przyk³ad
 ; Example
 ;
 ;
@@ -568,7 +568,7 @@ Charakterystyka trybu...
 ;*** Screen/Fonts (1/3)
 ;
 STR_DISPLAY_ITEM
-Wyôwietlane elementy...
+Wy¶wietlane elementy...
 ; Display item...
 ;
 STR_FONT
@@ -576,36 +576,36 @@ Czcionka...
 ; Font...
 ;
 STR_FONT_SIZE
-Wielkoôê...
+Wielko¶æ...
 ; Size...
 ;
 ;
 ;*** Screen/Arrows (1/2)
 ;
 STR_MODIFY_SIZE
-Dopasuj wielkoôê...
+Dopasuj wielko¶æ...
 ; Adjust size...
 ;
 ;
 ;*** System/Hotkey (2/2)
 ;
 STR_USE_MMB
-Uûyj ôrodkowego przycisku myszki
+U¿yj ¶rodkowego przycisku myszki
 ; Use middle mouse button
 ;
 ;
 ;*** Screen/Screen mode (2/7)
 ;
 STR_MINIMUM_SIZE
-Wielkoôê minimalna
+Wielko¶æ minimalna
 ; Minimum size
 ;
 STR_MAXIMUM_SIZE
-Wielkoôê maksymalna
+Wielko¶æ maksymalna
 ; Maximum size
 ;
 STR_DEFAULT_SIZE
-Wielkoôê domyôlna
+Wielko¶æ domy¶lna
 ; Default size
 ;
 STR_MAXIMUM_COLORS
@@ -616,15 +616,15 @@ Maksymalnie kolorów
 ;*** Misc. messages
 ;
 STR_LOADING_FONT
-Wczytujë czcionkë...
+Wczytujê czcionkê...
 ; Loading font...
 ;
 STR_FONT_COULD_NOT_BE_LOADED
-Nie moûna wczytaê czcionki!
+Nie mo¿na wczytaæ czcionki!
 ; Font could not be loaded!
 ;
 STR_ENTER_CONFIGURATION_FILENAME
-Podaj nazwë pliku konfiguracyjnego
+Podaj nazwê pliku konfiguracyjnego
 ; Enter configuration filename
 ;
 STR_SELECT_CONFIGURATION_TO_LOAD
@@ -632,7 +632,7 @@ Wybierz plik konfiguracyjny do wczytania
 ; Select configuration file to load
 ;
 STR_FILE_NOT_VALID_CONFIGURATION
-Plik nie jest plikiem konfiguracyjnym!\nPonowiê próbë?
+Plik nie jest plikiem konfiguracyjnym!\nPonowiæ próbê?
 ; File is not a valid configuration file!\nTry again?
 ;
 STR_SELECT_MENUS_TO_IMPORT
@@ -644,42 +644,42 @@ Wybierz typy plików do zaimportowania
 ; Select filetypes to import
 ;
 STR_SELECT_HOTKEYS_TO_IMPORT
-Wybierz wywoîania do zaimportowania
+Wybierz wywo³ania do zaimportowania
 ; Select hotkeys to import
 ;
 STR_SELECT_FUNCTION_TO_PASTE
-Wybierz funkcjë do wstawienia
+Wybierz funkcjê do wstawienia
 ; Select function to paste
 ;
 ;
 ;*** Configuration/Hotkeys (1/3)
 ;
 STR_NEW_HOTKEYS_MERGED
-Nowe wywoîanie zostaîo poîâczone z istniejâcym.
+Nowe wywo³anie zosta³o po³±czone z istniej±cym.
 ; New hotkeys merged with existing ones.
 ;
 STR_DEFAULT_HOTKEYS_MERGED
-Standardowe wywolanie zostaîo poîâczone z istniejâcym.
+Standardowe wywolanie zosta³o po³±czone z istniej±cym.
 ; Default hotkeys merged with existing ones.
 ;
 STR_SELECT_HOTKEY_TO_DELETE
-Wybierz wywoîanie do skasowania.
+Wybierz wywo³anie do skasowania.
 ; Select hotkey to delete.
 ;
 STR_SELECT_HOTKEY_TO_DUPLICATE
-Wybierz wywaîanie do duplikacji.
+Wybierz wywa³anie do duplikacji.
 ; Select hotkey to duplicate.
 ;
 STR_REALLY_DELETE_HOTKEY
-Czy chcesz skasowaê to wywoîanie?
+Czy chcesz skasowaæ to wywo³anie?
 ; Do you really want to delete this hotkey?
 ;
 STR_HOTKEY_DELETED
-Wywoîanie skasowane.
+Wywo³anie skasowane.
 ; Hotkey deleted.
 ;
 STR_HOTKEY_EDIT_SCREEN
-Edycja wywoîaï
+Edycja wywo³añ
 ; Hotkey edit screen
 ;
 ;
@@ -704,11 +704,11 @@ Poprzedni bank
 ;
 ;
 STR_CLEAR
-Wyczyôê
+Wyczy¶æ
 ; Clear
 ;
 STR_CLEAR_LAST
-Wyczyôê ost.
+Wyczy¶æ ost.
 ; Clear last
 ;
 ;
@@ -743,7 +743,7 @@ Wstaw...
 ; Paste...
 ;
 STR_MENU_ERASE
-Usuï
+Usuñ
 ; Erase
 ;
 STR_MENU_NEW
@@ -775,7 +775,7 @@ Trzy wiersze
 ; Three rows
 ;
 STR_GADGETROWS_SIX
-Szeôê wierszy
+Sze¶æ wierszy
 ; Six rows
 ;
 STR_MENUNAME_CONFIGURE
@@ -783,7 +783,7 @@ Konfiguracja
 ; Configure
 ;
 STR_MENUNAME_GADGETROWS
-Iloôê wierszy
+Ilo¶æ wierszy
 ; Button rows
 ;
 STR_MENUNAME_CLASSES
@@ -794,22 +794,22 @@ Klasy
 ;*** Misc. messages for classes management
 ;
 STR_FILECLASS_DEFINE
-Definicja dziaîaï dla klas...
+Definicja dzia³añ dla klas...
 ; Define an action for class...
 ;
 STR_FILECLASS_EDIT
-Wybierz klasë do edycji...
+Wybierz klasê do edycji...
 ; Select class to edit...
 ;
 STR_FILECLASS_DELETE
-Wybierz klasë do skasowania...
+Wybierz klasê do skasowania...
 ; Select class to delete...
 ;
 ;
 ;*** Screen/Fonts (2/3)
 ;
 STR_FONTPLACE_CLOCK
-Zegar/Pamiëê
+Zegar/Pamiêæ
 ; Clock/Memory
 ;
 STR_FONTPLACE_GADGETS
@@ -829,7 +829,7 @@ Okno katalogu
 ; Directory window
 ;
 STR_FONTPLACE_GENERAL
-Gîówna (8 punktów)
+G³ówna
 ; General
 ;General (8 point)
 ;
@@ -838,7 +838,7 @@ Ikonifikowane jako przyciski
 ; Iconify to buttons
 ;
 STR_FONTPLACE_PATHS
-Nazwy ôcieûek
+Nazwy ¶cie¿ek
 ; Path names
 ;
 STR_FONTPLACE_REQUESTERS
@@ -850,14 +850,14 @@ Linia statusowa
 ; Status bar
 ;
 STR_FONTPLACE_TEXTVIEWER
-Przeglâdarka tekstu
+Przegl±darka tekstu
 ; Text viewer
 ;
 ;
 ;*** Screen/Palette (1/4)
 ;
 STR_PALETTE_PRESETS
-Przykîady...
+Przyk³ady...
 ; Presets...
 ;
 ;
@@ -877,7 +877,7 @@ Nazwa pliku
 ; File name
 ;
 STR_FORMAT_SIZE
-Wielkoôê pliku
+Wielko¶æ pliku
 ; File size
 ;
 STR_FORMAT_BITS
@@ -906,11 +906,11 @@ STR_ICONS_DRAWER
 ;    Drawer icon
 ;
 STR_ICONS_TOOL
-   Domyôlna ikonka narzëdzia
+   Domy¶lna ikonka narzêdzia
 ;    Default Tool icon
 ;
 STR_ICONS_PROJECT
-   Domyôlna ikonka projektu
+   Domy¶lna ikonka projektu
 ;    Default Project icon
 ;
 ;
@@ -921,7 +921,7 @@ Przyciski
 ; Buttons
 ;
 STR_MAINMENU_DRIVES
-Urzâdzenia
+Urz±dzenia
 ; Drives
 ;
 STR_MAINMENU_FILETYPES
@@ -929,7 +929,7 @@ Typy plików
 ; Filetypes
 ;
 STR_MAINMENU_HOTKEYS
-Wywoîania
+Wywo³ania
 ; Hotkeys
 ;
 STR_MAINMENU_MENUS
@@ -967,7 +967,7 @@ Skasuj
 ; Delete
 ;
 STR_OPERATION_ERRORCHECK
-Bîëdy
+B³êdy
 ; Error check
 ;
 STR_OPERATION_GENERAL
@@ -1006,7 +1006,7 @@ Ikonki
 ; Icons
 ;
 STR_SYSTEM_MODULES
-Moduîy
+Modu³y
 ; Modules
 ;
 STR_SYSTEM_SHOWPATTERN
@@ -1018,7 +1018,7 @@ Start
 ; Startup
 ;
 STR_SYSTEM_VIEWPLAY
-Obraz i dúwiëk
+Obraz i d¼wiêk
 ; View & Play
 ;
 ;
@@ -1029,7 +1029,7 @@ Skopiuj bank
 ; Copy bank
 ;
 STR_GADGET_SWAPBANK
-Zamieï banki
+Zamieñ banki
 ; Swap bank
 ;
 STR_GADGET_DELETEBANK
@@ -1041,7 +1041,7 @@ Kopiuj przycisk
 ; Copy button
 ;
 STR_GADGET_SWAPGADGET
-Zamieï przyciski
+Zamieñ przyciski
 ; Swap button
 ;
 STR_GADGET_DELETEGADGET
@@ -1058,11 +1058,11 @@ Autom. ikonifikacja
 ; Auto iconify
 ;
 STR_FLAG_CDDESTINATION
-Zmieï kat. docelowy
+Zmieñ kat. docelowy
 ; CD destination
 ;
 STR_FLAG_CDSOURCE
-Zmieï kat. úródîowy
+Zmieñ kat. ¼ród³owy
 ; CD source
 ;
 STR_FLAG_DOPUSTOFRONT
@@ -1074,23 +1074,23 @@ Wszystkie pliki
 ; Do all files
 ;
 STR_FLAG_INCLUDEDOPUS
-Stosujâc DOpus-Startup
+Stosuj±c DOpus-Startup
 ; Include DOpus-Startup
 ;
 STR_FLAG_INCLUDESHELL
-Stosujâc Shell-Startup
+Stosuj±c Shell-Startup
 ; Include Shell-Startup
 ;
 STR_FLAG_NOQUOTE
-Bez cudzysîowów
+Bez cudzys³owów
 ; No filename quote
 ;
 STR_FLAG_OUTPUTFILE
-Wyjôcie do pliku
+Wyj¶cie do pliku
 ; Output to file
 ;
 STR_FLAG_OUTPUTWINDOW
-Okno wyjôciowe
+Okno wyj¶ciowe
 ; Output window
 ;
 STR_FLAG_RECURSIVE
@@ -1098,7 +1098,7 @@ Z podkatalogami
 ; Recursive directories
 ;
 STR_FLAG_RELOAD
-Przeîaduj kaûdy plik
+Prze³aduj ka¿dy plik
 ; Reload each file
 ;
 STR_FLAG_RESCANDEST
@@ -1106,7 +1106,7 @@ Przeskanuj miejsce przeznaczenia
 ; Rescan destination
 ;
 STR_FLAG_RESCANSOURCE
-Przeskanuj miejsce ûródîowe
+Przeskanuj miejsce ¿ród³owe
 ; Rescan source
 ;
 STR_FLAG_RUNASYNC
@@ -1125,7 +1125,7 @@ _Nazwa
 ; _Name
 ;
 STR_EDIT_SAMPLE
-Przykîad
+Przyk³ad
 ; Sample
 ;
 STR_EDIT_NEWENTRY
@@ -1137,11 +1137,11 @@ Duplikat
 ; Duplicate
 ;
 STR_EDIT_SWAP
-Zamieï
+Zamieñ
 ; Swap
 ;
 STR_EDIT_STACKSIZE
-_Wielkoôê stosu
+_Wielko¶æ stosu
 ; _Stack size
 ;
 STR_EDIT_PRIORITY
@@ -1149,7 +1149,7 @@ _Priorytet
 ; _Priority
 ;
 STR_EDIT_CLOSEDELAY
-_Opóúnienie zamkniëcia
+_Opó¼nienie zamkniêcia
 ; _Close delay
 ;
 STR_EDIT_ACTION
@@ -1168,7 +1168,7 @@ _ID klasy
 ; Class _ID
 ;
 STR_EDITCLASS_FILEVIEWER
-Prze_glâdarka
+Prze_gl±darka
 ; File _viewer
 ;
 ;
@@ -1179,11 +1179,11 @@ Kopiuj menu
 ; Copy menu
 ;
 STR_MENU_SWAPMENU
-Zamieï menu
+Zamieñ menu
 ; Swap menu
 ;
 STR_MENU_DELETEMENU
-Usuï menu
+Usuñ menu
 ; Delete menu
 ;
 STR_MENU_SORTMENU
@@ -1199,41 +1199,41 @@ Skopiuj element
 ; Copy item
 ;
 STR_MENU_SWAPITEM
-Zamieï element
+Zamieñ element
 ; Swap item
 ;
 STR_MENU_DELETEITEM
-Usuï element
+Usuñ element
 ; Delete item
 ;
 ;
 ;*** Drive button configuration screen
 ;
 STR_DRIVES_GETDRIVES
-Pobierz urzâdz.
+Pobierz urz±dz.
 ; Get drives
 ;
 STR_DRIVES_SORTBANK
-Uporzâdkuj bank
+Uporz±dkuj bank
 ; Sort bank
 ;
 STR_DRIVES_COPYDRIVE
-Skopiuj urzâdz.
+Skopiuj urz±dz.
 ; Copy drive
 ;
 STR_DRIVES_SWAPDRIVE
-Zmieï urzâdzenie
+Zmieñ urz±dzenie
 ; Swap drive
 ;
 STR_DRIVES_DELETEDRIVE
-Usuï urzâdzenie
+Usuñ urz±dzenie
 ; Delete drive
 ;
 ;
 ;*** Configuration/Hotkeys (2/3)
 ;
 STR_HOTKEYS_NEWHOTKEY
-Nowe wywoînaie
+Nowe wywo³naie
 ; New hotkey
 ;
 ;
@@ -1252,7 +1252,7 @@ Paleta kolorów
 ; Palette
 ;
 STR_SCREEN_SCREENMODE
-Tryby wyôwietlania
+Tryby wy¶wietlania
 ; Screen mode
 ;
 ;
@@ -1278,7 +1278,7 @@ Linia statusowa
 ; Status bar
 ;
 STR_COLOR_SELDISK
-Nazwa dysku úródîowego
+Nazwa dysku ¼ród³owego
 ; Selected disk name
 ;
 STR_COLOR_UNSELDISK
@@ -1306,15 +1306,15 @@ Suwaki
 ; Sliders
 ;
 STR_COLOR_ARROWS
-Strzaîki
+Strza³ki
 ; Arrows
 ;
 STR_COLOR_TINY
-Maîe przyciski
+Ma³e przyciski
 ; Tiny buttons
 ;
 STR_COLOR_CLOCK
-Zegar/pamiëê
+Zegar/pamiêæ
 ; Clock/memory bar
 ;
 STR_COLOR_REQUESTER
@@ -1326,22 +1326,22 @@ Ramki
 ; 3D boxes
 ;
 STR_COLOR_PATHNAME
-Nazwa ôcieûki
+Nazwa ¶cie¿ki
 ; Path name
 ;
 STR_COLOR_SELPATHNAME
-Zaznaczona nazwa ôcieûki
+Zaznaczona nazwa ¶cie¿ki
 ; Selected path name
 ;
 ;
 ;*** Screen/Screen mode (3/7)
 ;
 STR_SCREENMODE_WIDTH
-Sze_rokoôê
+Sze_roko¶æ
 ; _Width
 ;
 STR_SCREENMODE_HEIGHT
-_Wysokoôê
+_Wysoko¶æ
 ; _Height
 ;
 STR_SCREENMODE_COLORS
@@ -1349,18 +1349,18 @@ _Kolory
 ; _Colors
 ;
 STR_SCREENMODE_DEFAULT
-Uûyj domyôlnych
+U¿yj domy¶lnych
 ; Use default
 ;
 STR_SCREENMODE_HALFHEIGHT
-Poîowa wysokoôci ekranu
+Po³owa wysoko¶ci ekranu
 ; Half-height screen
 ;
 ;
 ;*** Operation/List format (3/5)
 ;
 STR_LISTFORMAT_TITLE
-Format wyôwietlania w
+Format wy¶wietlania w
 ; Format of the list in the
 ;
 STR_LISTFORMAT_RESET
@@ -1369,33 +1369,33 @@ Skasuj
 ;
 STR_LISTFORMAT_NAME
 
-; 
+;
 ;
 STR_LISTFORMAT_COMMENT
 
-; 
+;
 ;
 STR_LISTFORMAT_REVERSE
-Porzâdek odwrotny
+Porz±dek odwrotny
 ; Reverse sorting
 ;
 ;
 ;*** Screen/Arrows (2/2)
 ;
 STR_ARROWS_INSIDE
-Strzaîki w ôrodku
+Strza³ki w ¶rodku
 ; Arrows on the inside
 ;
 STR_ARROWS_OUTSIDE
-Strzaîki na zewnâtrz
+Strza³ki na zewn±trz
 ; Arrows on the outside
 ;
 STR_ARROWS_EACH
-Strzaîki po obu stronach suwaka
+Strza³ki po obu stronach suwaka
 ; One arrow at each end of the button
 ;
 STR_ARROWTYPE_UPDOWN
-Przewijanie góra/dóî
+Przewijanie góra/dó³
 ; Scroll up/down
 ;
 STR_ARROWTYPE_LEFTRIGHT
@@ -1403,7 +1403,7 @@ Przewijanie lewo/prawo
 ; Scroll left/right
 ;
 STR_ARROWTYPE_PREVNEXT
-Bufor poprzedni/nastëpny
+Bufor poprzedni/nastêpny
 ; Buffer previous/next
 ;
 ;
@@ -1417,7 +1417,7 @@ Nowy
 ;*** Common string
 ;
 STR_MISC_FLAGS
-Róûne...
+Ró¿ne...
 ; Misc. flags...
 ;
 ;
@@ -1428,19 +1428,19 @@ Kopiowanie plików i katalogów...
 ; When copying files and directories...
 ;
 STR_OP_COPY_CHECKDEST
-Przed rozpoczëciem sprawdú iloôê wolnego miejsca
+Przed rozpoczêciem sprawd¼ ilo¶æ wolnego miejsca
 ; Check destination's free space before starting
 ;
 STR_OP_COPY_SETARCHIVE
-Ustaw bit zarchiwizowany dla úródîa po zakoïczeniu operacji
+Ustaw bit zarchiwizowany dla ¼ród³a po zakoñczeniu operacji
 ; Set archive bit of source after finishing
 ;
 STR_OP_COPY_ALSOCOPY
-Skopiuj takûe...
+Skopiuj tak¿e...
 ; Also copy source's...
 ;
 STR_OP_COPY_DATESTAMP
-datë utworzenia pliku
+datê utworzenia pliku
 ; datestamp
 ;
 STR_OP_COPY_BITS
@@ -1452,23 +1452,23 @@ komentarz
 ; comment
 ;
 STR_OP_COPY_IFFILEEXISTS
-Kiedy plik juû istnieje...
+Kiedy plik ju¿ istnieje...
 ; What to do when a file already exists...
 ;
 STR_OP_COPY_ALWAYSREPLACE
-Zawsze zastëpuj pliki
+Zawsze zastêpuj pliki
 ; Always replace files
 ;
 STR_OP_COPY_NEVERREPLACE
-Nigdy nie zastëpuj plików
+Nigdy nie zastêpuj plików
 ; Never replace files
 ;
 STR_OP_COPY_ONLYOLDER
-Zastëpuj tylko stare pliki
+Zastêpuj tylko stare pliki
 ; Replace only older files
 ;
 STR_OP_COPY_ASKBEFORE
-Pytaj przed zastâpieniem
+Pytaj przed zast±pieniem
 ; Ask before replacing
 ;
 ;
@@ -1495,7 +1495,7 @@ DD-MM-RR  np.(22-09-98)
 ; DD-MM-YY    (22-09-92)
 ;
 STR_OP_DATE_NAMESUB
-Uûywaj substytów nazw (Dziô, Jutro, itp.)
+U¿ywaj substytów nazw (Dzi¶, Jutro, itp.)
 ; Name substitution (Today, Tomorrow, etc)
 ;
 STR_OP_DATE_12HOUR
@@ -1529,7 +1529,7 @@ Ignoruj bit 'kasowalny'
 ;*** Operation/Error check
 ;
 STR_OP_ERROR_ENABLE
-Wîâczone...
+W³±czone...
 ; Enable...
 ;
 STR_OP_ERROR_DOSREQ
@@ -1537,18 +1537,18 @@ Komunikaty DOS-u
 ; DOS requesters
 ;
 STR_OP_ERROR_OPUSREQ
-Komunikaty bîëdów Opusa
+Komunikaty b³êdów Opusa
 ; Opus error requesters
 ;
 ;
 ;*** Operation/General (1/4)
 ;
 STR_OP_GENERAL_DRAG
-Miëdzyklik przeciâga
+Miêdzyklik przeci±ga
 ; Click-M-Click drag
 ;
 STR_OP_GENERAL_DISPLAYINFO
-Wyôwietlaj informacje
+Wy¶wietlaj informacje
 ; Display info
 ;
 STR_OP_GENERAL_DOUBLECLICK
@@ -1567,7 +1567,7 @@ Twórz ikonki z katalogami
 ; Create icon with directories
 ;
 STR_OP_ICON_DOUNTOICONS
-Wykonuj operacje takûe na ikonkach
+Wykonuj operacje tak¿e na ikonkach
 ; Perform all actions on icons as well
 ;
 STR_OP_ICON_SELECTAUTO
@@ -1582,7 +1582,7 @@ Podczas operacji na plikach...
 ; When processing files...
 ;
 STR_OP_UPDATE_PROGRESSIND
-Wskaúnik postëpu operacji
+Wska¼nik postêpu operacji
 ; Operation progress indicator
 ;
 STR_OP_UPDATE_LEFTJUSTIFY
@@ -1590,19 +1590,19 @@ Równaj do lewej nazwy w linii statusowej
 ; Left-justify filename in status bar
 ;
 STR_OP_UPDATE_SCROLLTOFOLLOW
-Przewijaj zawartoôê okna aby ôledziê postëp operacji
+Przewijaj zawarto¶æ okna aby ¶ledziæ postêp operacji
 ; Scroll directory window to follow operations
 ;
 STR_OP_UPDATE_UPDATEFREE
-Uaktualnij iloôê wolnego miejsca na dysku
+Uaktualnij ilo¶æ wolnego miejsca na dysku
 ; Update free disk space
 ;
 STR_OP_UPDATE_STARTNOTIFY
-Odôwieûaj katalogi uûywajâc funkcji StartNotify()
+Od¶wie¿aj katalogi u¿ywaj±c funkcji StartNotify()
 ; Directory refresh using StartNotify()
 ;
 STR_OP_UPDATE_REDRAWMORE
-Odôwieûaj wiëcej niû êwierê strony
+Od¶wie¿aj wiêcej ni¿ æwieræ strony
 ; Redraw more than a quarter of a page
 ;
 STR_OP_UPDATE_QUIETGETDIR
@@ -1636,11 +1636,11 @@ Priorytet
 ;*** System/Clocks (1/2)
 ;
 STR_SYS_CLOCK_TITLE
-Zegar/pamiëê w lini statusowej...
+Zegar/pamiêæ w lini statusowej...
 ; Clock/memory bar...
 ;
 STR_SYS_CLOCK_MEMORY
-Monitor pamiëci
+Monitor pamiêci
 ; Memory monitor
 ;
 STR_SYS_CLOCK_CPUMONITOR
@@ -1672,7 +1672,7 @@ AppIkonka
 ; An AppIcon
 ;
 STR_SYS_CLOCK_SHOWFREEAS
-Pokaû iloôê wolnej pamiëci jako...
+Poka¿ ilo¶æ wolnej pamiêci jako...
 ; Show free space as...
 ;
 STR_SYS_CLOCK_BYTES
@@ -1707,7 +1707,7 @@ Buforów na okno
 ; Buffers per window
 ;
 STR_SYS_DIR_ALWAYSEMPTY
-Zawsze przenoô do pustego bufora
+Zawsze przeno¶ do pustego bufora
 ; Always move to an empty buffer
 ;
 STR_SYS_DIR_REREADINCOMPLETE
@@ -1719,11 +1719,11 @@ Przeszukuj bufory...
 ; Search buffers on...
 ;
 STR_SYS_DIR_SEARCHPARENT
-przy wywoîaniu funkcji Parent/Root
+przy wywo³aniu funkcji Parent/Root
 ; Parent/Root operation
 ;
 STR_SYS_DIR_DIRREAD
-przy zmianie katalogu poprzez dwuklik/miëdzyklik
+przy zmianie katalogu poprzez dwuklik/miêdzyklik
 ; Double-click/Click-m-click directory read
 ;
 STR_SYS_DIR_AUTODISKCHANGE
@@ -1731,15 +1731,15 @@ Autom. zm. dysku
 ; Auto diskchange
 ;
 STR_SYS_DIR_AUTODISKLOAD
-Autom. wyôw. zaw. dysku
+Autom. wy¶w. zaw. dysku
 ; Auto disk load
 ;
 STR_SYS_DIR_EXPANDPATHS
-Rozszerzaj ôcieûki dostëpu
+Rozszerzaj ¶cie¿ki dostêpu
 ; Expand pathnames
 ;
 STR_SYS_DIR_USEEXALL
-Uûywaj funkcji ExAll()
+U¿ywaj funkcji ExAll()
 ; Use ExAll()
 ;
 ;
@@ -1764,15 +1764,15 @@ Procent wolnego miejsca
 ;*** Screen/Palette (3/4)
 ;
 STR_PALETTE_RESET
-Przywróê
+Przywróæ
 ; Reset
 ;
 STR_PALETTE_DOPUS_DEFAULT
-Domyôlne Directory Opusa
+Domy¶lne Directory Opusa
 ; Directory Opus default
 ;
 STR_PALETTE_WB_DEFAULT
-Domyôlne Workbencha
+Domy¶lne Workbencha
 ; Workbench default
 ;
 STR_PALETTE_WB_CURRENT
@@ -1797,7 +1797,7 @@ Ogólne
 ;*** Filetype classes editing again - type of event
 ;
 STR_FTYPE_ACTION
-Dziaîanie
+Dzia³anie
 ; Action
 ;
 STR_FTYPE_COMMAND
@@ -1808,7 +1808,7 @@ Komenda
 ;*** Filetype class edit screen (2/2)
 ;
 STR_FILEVIEW_DEC
-Dziesiëtny
+Dziesiêtny
 ; Decimal
 ;
 ;
@@ -1830,7 +1830,7 @@ Ukrywaj pliki z ustawionym bitem h
 ; Hide files with hidden bit set
 ;
 STR_SYS_SHOWPATTERN_SHOW
-Pokaû
+Poka¿
 ; Show
 ;
 STR_SYS_SHOWPATTERN_HIDE
@@ -1841,7 +1841,7 @@ Schowaj
 ;*** System/Startup (1/2)
 ;
 STR_SYS_STARTUP_TITLE
-Zawartoôê katalogów pokazywana w oknach przy uruchomieniu programu...
+Zawarto¶æ katalogów pokazywana w oknach przy uruchomieniu programu...
 ; Directories to read on startup...
 ;
 STR_SYS_STARTUP_LEFT
@@ -1868,11 +1868,11 @@ Deikonifikacja
 ;*** System/View & Play (1/3)
 ;
 STR_SYS_VIEWPLAY_TITLE
-Wyôwietlanie obrazka/animacji (IFF ILBM/ANIM)...
+Wy¶wietlanie obrazka/animacji (IFF ILBM/ANIM)...
 ; Picture/animation viewer (IFF ILBM/ANIM)...
 ;
 STR_SYS_VIEWPLAY_BLACK
-Czarne tîo miëdzy obrazkami
+Czarne t³o miêdzy obrazkami
 ; Black background between pictures
 ;
 STR_SYS_VIEWPLAY_PAUSED
@@ -1880,39 +1880,39 @@ Animacja zatrzymana przy starcie
 ; Start animation paused
 ;
 STR_SYS_VIEWPLAY_8BITCOL
-8 bitów na kaûdâ skîadowâ
+8 bitów na ka¿d± sk³adow±
 ; 8-bits per gun color
 ;
 STR_SYS_VIEWPLAY_SHOWDELAY
-Opóúniaj wyôw.
+Opó¼niaj wy¶w.
 ; Show delay
 ;
 STR_SYS_VIEWPLAY_FADEDELAY
-Opóúniaj wyg.
+Opó¼niaj wyg.
 ; Fade delay
 ;
 STR_SYS_VIEWPLAY_SOUNDPLAYER
-Odtwarzanie dúwiëku (IFF 8SVX)...
+Odtwarzanie d¼wiêku (IFF 8SVX)...
 ; Sound player (IFF 8SVX)...
 ;
 STR_SYS_VIEWPLAY_FILTER
-Wyîâcz filtr audio podczas odtwarzania
+Wy³±cz filtr audio podczas odtwarzania
 ; Turn audio filter off for play
 ;
 STR_SYS_VIEWPLAY_LOOP
-Zapëtlenie przy dwulkiku
+Zapêtlenie przy dwulkiku
 ; Loop on double-click
 ;
 STR_SYS_VIEWPLAY_TEXTVIEW
-Wyôwietlanie tekstu...
+Wy¶wietlanie tekstu...
 ; Text viewer...
 ;
 STR_SYS_VIEWPLAY_BORDERS
-Ramki w przeglâdarce
+Ramki w przegl±darce
 ; Text viewer borders
 ;
 STR_SYS_VIEWPLAY_TABSIZE
-Wielkoôê tabulatora
+Wielko¶æ tabulatora
 ; Tab size
 ;
 ;
@@ -1922,11 +1922,11 @@ Wielkoôê tabulatora
 ;*** Screen/General (1/4)
 ;
 STR_SCREEN_GENERAL_TINYGADS
-Maîe przyciski na dole po prawej
+Ma³e przyciski na dole po prawej
 ; Bottom-right tiny buttons
 ;
 STR_SCREEN_GENERAL_GADGETSLIDERS
-Gadûet przewijania banków przycisków
+Gad¿et przewijania banków przycisków
 ; Button banks sliders
 ;
 STR_SCREEN_GENERAL_INDICATERMB
@@ -1952,21 +1952,21 @@ Zdarzenia...
 ;*** Filetype configuration screen
 ;
 STR_FILETYPEACTIONLIST_TITLE
-Definicja dziaîaï dla typów plików...
+Definicja dzia³añ dla typów plików...
 ; Defined filetype actions...
 ;
 ;
 ;*** Configuration/Hotkeys (3/3)
 ;
 STR_HOTKEYSLIST_TITLE
-Definiowanie wywoîaï...
+Definiowanie wywo³añ...
 ; Global hotkeys defined...
 ;
 ;
 ;*** Screen/Screen mode (4/7)
 ;
 STR_SCREENMODELIST_TITLE
-Tryby wyôwietlania...
+Tryby wy¶wietlania...
 ; Display mode...
 ;
 ;
@@ -1998,15 +1998,15 @@ Pliki najpierw
 ; Note: these should be *exactly* 41 characters long!
 ;
 STR_FUNCTIONLIST_ABOUT
-About         -    Wyôw. info o programie
+About         -    Wy¶w. info o programie
 ; About         -      Display program info
 ;
 STR_FUNCTIONLIST_ADDICON
-AddIcon       - Dodaje ikonkë do elementu
+AddIcon       - Dodaje ikonkê do elementu
 ; AddIcon       -      Add icons to entries
 ;
 STR_FUNCTIONLIST_ALARM
-Alarm         -    Odtwarza dúwiëk alarmu
+Alarm         -    Odtwarza d¼wiêk alarmu
 ; Alarm         -            Sound an alarm
 ;
 STR_FUNCTIONLIST_ALL
@@ -2014,7 +2014,7 @@ All           -  Zazn. wszystkie elementy
 ; All           -        Select all entries
 ;
 STR_FUNCTIONLIST_ANSIREAD
-AnsiRead      -  Przeglâdarka tekstu ANSI
+AnsiRead      -  Przegl±darka tekstu ANSI
 ; AnsiRead      -          ANSI text viewer
 ;
 STR_FUNCTIONLIST_AREXX
@@ -2026,7 +2026,7 @@ Assign        -        Tworzy przypisanie
 ; Assign        -    Assign logical devices
 ;
 STR_FUNCTIONLIST_BEEP
-Beep          - Odtwarza dúwiëk systemowy
+Beep          - Odtwarza d¼wiêk systemowy
 ; Beep          -              Sound a beep
 ;
 STR_FUNCTIONLIST_BUFFERLIST
@@ -2042,19 +2042,19 @@ CD            -  Zmienia aktualny katalog
 ; CD            -  Change current directory
 ;
 STR_FUNCTIONLIST_CHECKFIT
-CheckFit      -    Sprawdza czy dane wejdâ
+CheckFit      -    Sprawdza czy dane wejd±
 ; CheckFit      - Check if entries will fit
 ;
 STR_FUNCTIONLIST_CLEARBUFFERS
-ClearBuffers  -   Czyôci bufory katalogów
+ClearBuffers  -   Czy¶ci bufory katalogów
 ; ClearBuffers  -       Clear buffered dirs
 ;
 STR_FUNCTIONLIST_CLEARSIZES
-ClearSizes    -  Usuwa wielkoôci katalogów
+ClearSizes    -  Usuwa wielko¶ci katalogów
 ; ClearSizes    -    Remove dir byte counts
 ;
 STR_FUNCTIONLIST_CLEARWIN
-ClearWin      -      Czyôci aktualne okno
+ClearWin      -      Czy¶ci aktualne okno
 ; ClearWin      -  Clear the current window
 ;
 STR_FUNCTIONLIST_CLONE
@@ -2070,7 +2070,7 @@ Configure     -  Uruchamia edytor konfig.
 ; Configure     -      Launch config editor
 ;
 STR_FUNCTIONLIST_CONTST
-ContST        -   Kontynuuje odtw. moduîu
+ContST        -   Kontynuuje odtw. modu³u
 ; ContST        -  Restart paused ST module
 ;
 STR_FUNCTIONLIST_COPY
@@ -2078,11 +2078,11 @@ Copy          -  Kopiuje wybrane elementy
 ; Copy          -     Copy selected entries
 ;
 STR_FUNCTIONLIST_COPYAS
-CopyAs        -  Kopiuje zmieniajâc nazwë
+CopyAs        -  Kopiuje zmieniaj±c nazwê
 ; CopyAs        -       Copy with new names
 ;
 STR_FUNCTIONLIST_COPYWINDOW
-CopyWindow    -    Kopiuje zawartoôê okna
+CopyWindow    -    Kopiuje zawarto¶æ okna
 ; CopyWindow    -  Copy one window to other
 ;
 ;
@@ -2091,7 +2091,7 @@ DateStamp     -    Modyfikuje daty plików
 ; DateStamp     -    Modify file datestamps
 ;
 STR_FUNCTIONLIST_DEFAULTS
-Defaults      -  Ustawia domyôlnâ konfig.
+Defaults      -  Ustawia domy¶ln± konfig.
 ; Defaults      - Set default configuration
 ;
 STR_FUNCTIONLIST_DELETE
@@ -2111,15 +2111,15 @@ DiskcopyBG    -      Kopiuje dyski we tle
 ; DiskcopyBG    -    Diskcopy in background
 ;
 STR_FUNCTIONLIST_DISKINFO
-Diskinfo      - Wyôwietla inform. o dysku
+Diskinfo      - Wy¶wietla inform. o dysku
 ; DiskInfo      -    Display info on a disk
 ;
 STR_FUNCTIONLIST_DISPLAYDIR
-DisplayDir    -     Uaktualnia wyôw. kat.
+DisplayDir    -     Uaktualnia wy¶w. kat.
 ; DisplayDir    -  Update directory display
 ;
 STR_FUNCTIONLIST_DOPUSTOBACK
-DopusToBack   -    Przenosi ekran to tyîu
+DopusToBack   -    Przenosi ekran to ty³u
 ; DopusToBack   -   Move screen to the back
 ;
 STR_FUNCTIONLIST_DOPUSTOFRONT
@@ -2131,11 +2131,11 @@ Encrypt       -      Koduje wybrane pliki
 ; Encrypt       -    Encrypt selected files
 ;
 STR_FUNCTIONLIST_ENDFUNCTION
-FinishSection -  Koïczy polecenia powyûej
+FinishSection -  Koñczy polecenia powy¿ej
 ; FinishSection -     Finish above commands
 ;
 STR_FUNCTIONLIST_ERRORHELP
-ErrorHelp     -     Pomoc o bîëdzie DOS-u
+ErrorHelp     -     Pomoc o b³êdzie DOS-u
 ; ErrorHelp     -      Help with DOS errors
 ;
 STR_FUNCTIONLIST_EXECUTE
@@ -2143,7 +2143,7 @@ Execute       -     Wykonuje plik wsadowy
 ; Execute       -       Execute batch files
 ;
 STR_FUNCTIONLIST_EXTRACT
-Ekstrakt      -           Wyodr?bni? archiwum
+Extract       -     Wypakowuje archiwa
 ; Extract       -           Extract archive
 ;
 STR_FUNCTIONLIST_FORMAT
@@ -2155,19 +2155,19 @@ FormatBG      -     Formatuje dyski w tle
 ; FormatBG      -      Format in background
 ;
 STR_FUNCTIONLIST_GETDEVICES
-GetDevices    -  Wyôwietla listë urzâdzeï
+GetDevices    -  Wy¶wietla listê urz±dzeñ
 ; GetDevices    -       Display device list
 ;
 STR_FUNCTIONLIST_GETSIZES
-GetSizes      -     Oblicza wielkoôê kat.
+GetSizes      -     Oblicza wielko¶æ kat.
 ; GetSizes      - Calculate total dir sizes
 ;
 STR_FUNCTIONLIST_HELP
-Help          -      Wîâcza/wyîâcza pomoc
+Help          -      W³±cza/wy³±cza pomoc
 ; Help          -  Turn help mode on or off
 ;
 STR_FUNCTIONLIST_HEXREAD
-HexRead       -   Przeglâdarka tekstu HEX
+HexRead       -   Przegl±darka tekstu HEX
 ; HexRead       -   Hexadecimal text viewer
 ;
 STR_FUNCTIONLIST_HUNT
@@ -2179,7 +2179,7 @@ Iconify       -       Ikonifikuje program
 ; Iconify       -           Iconify program
 ;
 STR_FUNCTIONLIST_ICONINFO
-IconInfo      -   Wyôwietla info o ikonce
+IconInfo      -   Wy¶wietla info o ikonce
 ; IconInfo      - Give information on icons
 ;
 STR_FUNCTIONLIST_INSTALL
@@ -2195,19 +2195,19 @@ LastSaved     -  Wczyt. ost. zapis. konf.
 ; LastSaved     -    Read last-saved config
 ;
 STR_FUNCTIONLIST_LOADCONFIG
-LoadConfig    -    Wczytuje wybranâ konf.
+LoadConfig    -    Wczytuje wybran± konf.
 ; LoadConfig    -     Load nominated config
 ;
 STR_FUNCTIONLIST_LOADSTRINGS
-LoadStrings   -  Wczyt. nowy ciâg z pliku
+LoadStrings   -  Wczyt. nowy ci±g z pliku
 ; LoadStrings   -    Load a new string file
 ;
 STR_FUNCTIONLIST_LOOPPLAY
-LoopPlay      - Odtw. dúwiëkowe zapëtlone
+LoopPlay      -   Odtw. zapêtlone d¼wiêki
 ; LoopPlay      -     Loop-play sound files
 ;
 STR_FUNCTIONLIST_LOOPPLAY8SVX
-LoopPlay8svx   -     Odtw. dúwiëkowe zapëtlone
+LoopPlay8svx  -   Odtw. zapêtlone d¼wiêki
 ; LoopPlay8svx  -     Loop-play sound files
 ;
 STR_FUNCTIONLIST_MAKEDIR
@@ -2215,7 +2215,7 @@ Makedir       -       Tworzy nowy katalog
 ; Makedir       -    Create a new directory
 ;
 STR_FUNCTIONLIST_MODIFY
-Modify        -      Zmienia konfiguracjë
+Modify        -      Zmienia konfiguracjê
 ; Modify        -      Change configuration
 ;
 STR_FUNCTIONLIST_MOVE
@@ -2223,7 +2223,7 @@ Move          - Przenosi wybrane elementy
 ; Move          -     Move selected entries
 ;
 STR_FUNCTIONLIST_MOVEAS
-MoveAs        - Przenosi zmieniajâc nazwë
+MoveAs        - Przenosi zmieniaj±c nazwê
 ; MoveAs        -       Move with new names
 ;
 STR_FUNCTIONLIST_NEWCLI
@@ -2243,15 +2243,15 @@ Parent        - Pokazuje zaw. nadrz. kat.
 ; Parent        -     Read parent directory
 ;
 STR_FUNCTIONLIST_PLAY
-Play          -  Odtwarza pliki dúwiëkowe
+Play          -  Odtwarza pliki d¼wiêkowe
 ; Play          - Play selected sound files
 ;
 STR_FUNCTIONLIST_PLAY8SVX
-  Play8svx      - Odtwarza pliki dúwiëkowe
+Play8svx      -  Odtwarza pliki d¼wiêkowe
 ; Play8svx      - Play selected sound files
 ;
 STR_FUNCTIONLIST_PLAYST
-PlayST        -  Odtwarza moduîy muzyczne
+PlayST        -  Odtwarza modu³y muzyczne
 ; PlayST        -      Play ST modules only
 ;
 STR_FUNCTIONLIST_PRINT
@@ -2259,7 +2259,7 @@ Print         -     Drukuje wybrane pliki
 ; Print         -      Print selected files
 ;
 STR_FUNCTIONLIST_PRINTDIR
-PrintDir      -     Drukuje wyôw. katalog
+PrintDir      -     Drukuje wy¶w. katalog
 ; PrintDir      - Print displayed directory
 ;
 STR_FUNCTIONLIST_PROTECT
@@ -2267,15 +2267,15 @@ Protect       - Modyfikuje bity protekcji
 ; Protect       -    Modify protection bits
 ;
 STR_FUNCTIONLIST_QUIT
-Quti          -  Koïczy pracë z programem
+Quti          -  Koñczy pracê z programem
 ; Quit          -       Quit Directory Opus
 ;
 STR_FUNCTIONLIST_READ
-Read          -       Przeglâdarka tekstu
+Read          -       Przegl±darka tekstu
 ; Read          -         Plain text viewer
 ;
 STR_FUNCTIONLIST_REDRAW
-Redraw        -           Odôwierza ekran
+Redraw        -           Od¶wierza ekran
 ; Redraw        -        Redraw main screen
 ;
 STR_FUNCTIONLIST_RELABEL
@@ -2283,7 +2283,7 @@ Relabel       -      Zmienia nazwy dysków
 ; Relabel       -         Change disk names
 ;
 STR_FUNCTIONLIST_REMEMBER
-Remember      -    Zapamiëtuje stan konf.
+Remember      -    Zapamiêtuje stan konf.
 ; Remember      -     Remember config state
 ;
 STR_FUNCTIONLIST_RENAME
@@ -2299,11 +2299,11 @@ Reselect      -     Ponownie zaznacza el.
 ; Reselect      -          Reselect entries
 ;
 STR_FUNCTIONLIST_RESTORE
-Restore       - Przywr. zapamiëtanâ konf.
+Restore       - Przywr. zapamiêtan± konf.
 ; Restore       -   Restore remembered cfg.
 ;
 STR_FUNCTIONLIST_ROOT
-Root          -    Wczytuje str. kat. gî.
+Root          -    Wczytuje str. kat. g³.
 ; Root          -       Read root directory
 ;
 STR_FUNCTIONLIST_RUN
@@ -2311,7 +2311,7 @@ Run           -         Uruchamia program
 ; Run           -             Run a program
 ;
 STR_FUNCTIONLIST_SAVECONFIG
-SaveConfig    -   Zapisuje aktualnâ konf.
+SaveConfig    -   Zapisuje aktualn± konf.
 ; SaveConfig    -       Save current config
 ;
 STR_FUNCTIONLIST_SCANDIR
@@ -2319,7 +2319,7 @@ ScanDir       -   Odczytuje wskazany kat.
 ; ScanDir       -  Load nominated directory
 ;
 STR_FUNCTIONLIST_SEARCH
-Search        -    Szuka ciâgów w plikach
+Search        -    Szuka ci±gów w plikach
 ; Search        - Search files for a string
 ;
 STR_FUNCTIONLIST_SELECT
@@ -2327,7 +2327,7 @@ Select        -         Zaznacza elementy
 ; Select        -   Wildcard-select entries
 ;
 STR_FUNCTIONLIST_SHOW
-Show          -         Wyôwietla obrazki
+Show          -         Wy¶wietla obrazki
 ; Show          -    Display graphic images
 ;
 STR_FUNCTIONLIST_SMARTREAD
@@ -2339,7 +2339,7 @@ StopST        -  Przerywa odtw. mod. muz.
 ; StopST        -    Stop ST module playing
 ;
 STR_FUNCTIONLIST_SWAPWINDOW
-SwapWindows   -  Zamienia zawartoôê okien
+SwapWindows   -  Zamienia zawarto¶æ okien
 ; SwapWindow    -  Swap contents of windows
 ;
 STR_FUNCTIONLIST_TOGGLE
@@ -2351,19 +2351,19 @@ UnIconify     -     Deikonifikuje program
 ; UnIconify     -        Un-iconify program
 ;
 STR_FUNCTIONLIST_USER_FTYPE1
-User1         - Oper. def. przez uûytk. 1
+User1         - Oper. def. przez u¿ytk. 1
 ; User1         -  Custom filetype action 1
 ;
 STR_FUNCTIONLIST_USER_FTYPE2
-User2         - Oper. def. przez uûytk. 2
+User2         - Oper. def. przez u¿ytk. 2
 ; User2         -  Custom filetype action 2
 ;
 STR_FUNCTIONLIST_USER_FTYPE3
-User3         - Oper. def. przez uûytk. 3
+User3         - Oper. def. przez u¿ytk. 3
 ; User3         -  Custom filetype action 3
 ;
 STR_FUNCTIONLIST_USER_FTYPE4
-User4         - Oper. def. przez uûytk. 4
+User4         - Oper. def. przez u¿ytk. 4
 ; User4         -  Custom filetype action 4
 ;
 STR_FUNCTIONLIST_VERIFY
@@ -2371,7 +2371,7 @@ Verify        -               Weryfikacja
 ; Verify        -           Verify function
 ;
 STR_FUNCTIONLIST_VERSION
-Version       -    Wyôwietla numer wersji
+Version       -    Wy¶wietla numer wersji
 ; Version       -   Display version numbers
 ;
 ;
@@ -2384,19 +2384,19 @@ STR_COMMANDSEQ_DESTINATION
 ; {d}  -         Destination directory name
 ;
 STR_COMMANDSEQ_FIRSTFILE
-{f}  -    Pierwszy zazn. el. (ze ôcieûkâ)
+{f}  -    Pierwszy zazn. el. (ze ¶cie¿k±)
 ; {f}  -   First selected entry (with path)
 ;
 STR_COMMANDSEQ_ALLFILES
-{F}  -   Wszyst. zazn. el. (ze ôcieûkami)
+{F}  -   Wszyst. zazn. el. (ze ¶cie¿kami)
 ; {F}  -  All selected entries (with paths)
 ;
 STR_COMMANDSEQ_FIRSTFILEUNSEL
-{fu} -Pierwszy el. (ze ôcieûkâ; nieodzn.)
+{fu} -Pierwszy el. (ze ¶cie¿k±; nieodzn.)
 ; {fu} -   First entry (path ; no unselect)
 ;
 STR_COMMANDSEQ_ALLFILESUNSEL
-{Fu} -     Wsz. el. (ze ôcieûkâ; nieodzn)
+{Fu} -     Wsz. el. (ze ¶cie¿k±; nieodzn)
 ; {Fu} -   All entries (path ; no unselect)
 ;
 STR_COMMANDSEQ_FIRSTFILENOPATH
@@ -2436,11 +2436,11 @@ STR_COMMANDSEQ_FONTREQ
 ; {Ro} -                     Font requester
 ;
 STR_COMMANDSEQ_ARGUMENTS
-{Rs} -                  Okno wyboru ciâgu
+{Rs} -                  Okno wyboru ci±gu
 ; {Rs} -                   String requester
 ;
 STR_COMMANDSEQ_SOURCE
-{s}  -          Nazwa katalogu úródîowego
+{s}  -          Nazwa katalogu ¼ród³owego
 ; {s}  -              Source directory name
 ;
 ;
@@ -2449,7 +2449,7 @@ STR_COMMANDSEQ_SOURCE
 ; These should be no longer than 41 characters
 ;
 STR_CLASSOPS_AND
-And          - poczâtek innej grupy
+And          - pocz±tek innej grupy
 ; And          - start of another group
 ;
 STR_CLASSOPS_MATCH
@@ -2465,7 +2465,7 @@ MatchComment - tekst
 ; MatchComment - text
 ;
 STR_CLASSOPS_MATCHDATE
-MatchDate    - data lub przedziaî
+MatchDate    - data lub przedzia³
 ; MatchDate    - date string or range
 ;
 STR_CLASSOPS_MATCHNAME
@@ -2473,19 +2473,19 @@ MatchName    - nazwa pliku
 ; MatchName    - filename
 ;
 STR_CLASSOPS_MATCHSIZE
-MatchSize    - wielkoôê z >, < lub =
+MatchSize    - wielko¶æ z >, < lub =
 ; MatchSize    - value with >, < and =
 ;
 STR_CLASSOPS_MOVE
-Move         - przesuniëcie stâd
+Move         - przesuniêcie st±d
 ; Move         - byte offset from here
 ;
 STR_CLASSOPS_MOVETO
-MoveTo       - przesuniëcie od poczâtku
+MoveTo       - przesuniêcie od pocz±tku
 ; MoveTo       - absolute location
 ;
 STR_CLASSOPS_OR
-Or           - poczâtek innej grupy
+Or           - pocz±tek innej grupy
 ; Or           - start of another group
 ;
 STR_CLASSOPS_SEARCHFOR
@@ -2494,7 +2494,7 @@ SearchFor    - tekst lub $hex
 ;
 ;
 ;
-; 
+;
 STR_BY
 na
 ; by
@@ -2503,23 +2503,23 @@ na
 ;*** Hotkey configuration screen - messages
 ;
 STR_SELECT_HOTKEY_TO_SWAP
-Wybierz wywoîanie do zamiany.
+Wybierz wywo³anie do zamiany.
 ; Select hotkey to swap.
 ;
 STR_SELECT_SECOND_HOTKEY_TO_SWAP
-Wybierz kolejne wywoîanie do zamiany z pierwszym.
+Wybierz kolejne wywo³anie do zamiany z pierwszym.
 ; Select second hotkey to swap with first.
 ;
 ;
 ;*** System/Modules
 ;
 STR_MODULE_LIST_TITLE
-Obsîugiwane zewnëtrzne moduîy...
+Obs³ugiwane zewnêtrzne modu³y...
 ; External support modules...
 ;
 ;
 STR_MODULE_LIST_CHECK_STRING
-(   Oznacza moduîy wczytywane przy starcie)
+(   Oznacza modu³y wczytywane przy starcie)
 ; (  Check indicates a module to be pre-loaded)
 ;
 ;
@@ -2548,34 +2548,34 @@ Duplikat...
 ;
 ;
 STR_FILECLASS_DUPLICATE
-Wybierz klasë do duplikacji...
+Wybierz klasê do duplikacji...
 ; Select class to duplicate...
 ;
 ;
 ;*** Menus (4/5)
 ;
 STR_MENU_CLEARCLIPS
-Wyczyôê przechowywane
+Wyczy¶æ przechowywane
 ; Clear clips
 ;
 ;
 ;*** Another common message
 ;
 STR_REALLY_CLEAR_CLIPS
-Czy na pewno usunâê wszystkie przechowywane funkcje?
+Czy na pewno usun±æ wszystkie przechowywane funkcje?
 ; Really clear all clipped functions?
 ;
 ;
 ;*** Screen/General (2/4)
 ;
 STR_SCREEN_GENERAL_DRAGREQUESTERS
-Przeciâganie komunikatów
+Przeci±ganie komunikatów
 ; Draggable requesters
 ;
 ;
 ;
 STR_FORMAT_OWNER
-Wîaôciciel
+W³a¶ciciel
 ; Owner
 ;
 STR_FORMAT_GROUP
@@ -2596,7 +2596,7 @@ Faraon
 ; Pharaoh
 ;
 STR_PALETTE_SUNSET
-Wchód sîoïca
+Wchód s³oñca
 ; Sunset
 ;
 STR_PALETTE_OCEAN
@@ -2627,7 +2627,7 @@ A2024
 ;*** Filetype classes editing again
 ;
 STR_FTYPE_CLICKMCLICK
-Miëdzyklik
+Miêdzyklik
 ; Click-m-click
 ;
 STR_FTYPE_DOUBLECLICK
@@ -2667,7 +2667,7 @@ Workbench: Kopia ekranu
 ; Workbench:Clone
 ;
 STR_MODE_WORKBENCH_USE
-Workbench: Uûyj
+Workbench: U¿yj
 ; Workbench:Use
 ;
 ;
@@ -2687,7 +2687,7 @@ Sieciowe bity protekcji
 ;*** Menus (5/5)
 ;
 STR_MENUNAME_NEATSTUFF
-Narzëdzia
+Narzêdzia
 ; Tools
 ;
 STR_NEAT_PAINT_MODE
@@ -2710,28 +2710,28 @@ STR_PAINT_STATE
 ;*** Screen/General (3/4)
 ;
 STR_SCREEN_GENERAL_TITLEBARSTATUS
-Wyôwietlaj teksty statusowe na belce tytuîowej
+Wy¶wietlaj teksty statusowe na belce tytu³owej
 ; Display status text in title bar
 ;
 ;
 ;*** Operation/Update (2/3)
 ;
 STR_OP_UPDATE_PROGRESSIND_COPY
-Wskaúnik postëpu aktualnego pliku (kopiowanie)
+Wska¼nik postêpu aktualnego pliku (kopiowanie)
 ; Current file progress indicator (Copy)
 ;
 ;
 ;*** Screen/Screen mode (6/7)
 ;
 STR_SCREEN_MODE_USE
-Uûyj
+U¿yj
 ; Use
 ;
 ;
 ;*** Screen/General (4/4)
 ;
 STR_SCREEN_GENERAL_WINDOWBORDERS
-Ramki na wîasnym ekranie
+Ramki na w³asnym ekranie
 ; Custom screen window borders
 ;
 ;
@@ -2752,7 +2752,7 @@ Suwaki
 ;*** Operation/Update (3/3)
 ;
 STR_OP_UPDATE_PROGRESS
-Pasek postëpu...
+Pasek postêpu...
 ; Progress indicator...
 ;
 ;
@@ -2766,7 +2766,7 @@ Czcionka ekranu
 ;*** List - ARexx commands (2/4)
 ;
 STR_FUNCTIONLIST_SETVAR
-SetVar       - Ustawia wewnëtrznâ zmiennâ
+SetVar       - Ustawia wewnêtrzn± zmienn±
 ; SetVar        -  Set an internal variable
 ;
 ;
@@ -2791,14 +2791,14 @@ Notify        -             Powiadomienie
 ; Notify        -    Notification requester
 ;
 STR_FUNCTIONLIST_PARENTLIST
-ParentList    -    Lista nadrzëdnych kat.
+ParentList    -    Lista nadrzêdnych kat.
 ; ParentList    -   List parent directories
 ;
 ;
 ;*** Operation/List format (5/5)
 ;
 STR_SIZE_KMGMODE
-Pokazuj wielkoôci w K/M/G
+Pokazuj wielko¶ci w K/M/G
 ; Show size in K/M/G
 ;
 ;
@@ -2817,53 +2817,53 @@ Pozycja X
 ; Left X
 ;
 STR_SYS_WIDTH
-Szerokoôê
+Szeroko¶æ
 ; Width
 ;
 STR_SYS_HEIGHT
-Wysokoôê
+Wysoko¶æ
 ; Height
 ;
 ;
 ;*** List - file identification commands (2/2)
 ;
 STR_CLASSOPS_MATCHI
-MatchI       - tekst (bez wielkoôci znaków)
+MatchI       - tekst (bez wielko¶ci znaków)
 ; MatchI       - text (case-insensitive)
 ;
 ;
 ;*** Menu configuration screen (3/3)
 ;
 STR_MENU_MAX_REACHED
-Uwaga! Niektóre menu nie zostaîy zaimportowane z powodu braku miejsca.
+Uwaga! Niektóre menu nie zosta³y zaimportowane z powodu braku miejsca.
 ; Warning! Some menus were not imported due to lack of free space.
 ;
 ;
 ;*** Operation/General (2/4)
 ;
 STR_OP_GENERAL_FMPARENTMODE
-Nadrzëdne jak w FileMasterze
+Nadrzêdne jak w FileMasterze
 ; FileMaster-like Parent
 ;
 ;
 ;*** Operation/Copy (2/2)
 ;
 STR_OP_COPY_COPYARCHIVE
-Kopiuj takûe bit A
+Kopiuj tak¿e bit A
 ; Copy archive bit too
 ;
 ;
 ;*** Operation/General (3/4)
 ;
 STR_OP_GENERAL_FORCEQUIT
-Nie pytaj przed zakoïczeniem pracy
+Nie pytaj przed zakoñczeniem pracy
 ; Don't ask before quit
 ;
 ;
 ;*** General usage buttons (2/2)
 ;
 STR_USE
-Uûyj
+U¿yj
 ; Use
 ;
 ;
@@ -2877,5 +2877,5 @@ MakeLink      - Tworzy odn. soft lub hard
 ;*** Operation/General (4/4)
 ;
 STR_OP_GENERAL_MMBSELECTS
-Klikniëcie MMB wybiera lister
+Klikniêcie MMB wybiera lister
 ; Single MMB click selects lister
