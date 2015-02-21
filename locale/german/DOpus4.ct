@@ -5,7 +5,7 @@
 ## chunk AUTH Christoph Gutjahr
 ;#basename DOpus4
 ;#language english
-;#version 3
+;#version 4
 ;
 ; DOpus4.cd - Directory Opus 4 catalog description file
 ;
@@ -248,7 +248,7 @@ Konfigurations-Programm konnte nicht gefunden/geladen werden.
 ;
 STR_ALIEN_WINDOWS
 Auf dem Opus-Bildschirm sind fremde Fenster geöffnet.\nWähle 'Abbrechen' und schließe Sie oder wähle Schließen\ndann schließt Opus sie (Absturz-Gefahr!)
-; There are alien windows open on the Directory Opus screen.\nSelect Cancel and then close them yourself, or select Close\nand Directory Opus will close them for you (DANGER!)
+; There are visitor windows open on the Directory Opus screen.\nClose all visitor windows and select Retry\n or select Cancel to return to Directory Opus.
 ;
 STR_REALLY_DELETE
 Angewählte Einträge wirklich löschen?
@@ -316,7 +316,7 @@ Kommentar eingeben
 ;
 STR_CANNOT_CLOSE_SCREEN
 Ich kann nicht den Bildschirm da geschlossen\nfremde Fenster geöffnet drauf sind.\nIch werde ruhig warten, bis sie geschlossen werden
-; I cannot close the screen because\nthere are alien windows opened on it.\nI'll wait quietly until they are closed
+; I cannot close the screen because\nthere are visitor windows opened on it.\nI'll wait quietly until they are closed
 ;
 STR_ENTER_PASSWORD
 Passwort eingeben
@@ -499,7 +499,7 @@ _Nochmal
 ;
 STR_RETRY
 _Nochmal
-; Retry
+; _Retry
 ;
 STR_ABORT
 _Abbrechen
@@ -824,8 +824,8 @@ Maske:
 ; Mask:
 ;
 STR_PROTECT_HIDDEN
-_H-Versteckt
-; _Hidden
+_Hold
+; _Hold
 ;
 STR_PROTECT_SCRIPT
 _S-Skript
